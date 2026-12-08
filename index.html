@@ -35,6 +35,23 @@
                 }
             }
         }
+
+        // Fonctions utilitaires d'images définies dès le <head> pour éviter tout ReferenceError sur onerror
+        function resolveImgUrl(path) {
+            if (!path) return '';
+            return encodeURI(path).replace(/'/g, '%27');
+        }
+
+        function handleImgError(imgEl, previewSrc, dishName) {
+            const safePreview = resolveImgUrl(previewSrc);
+            if (safePreview && !imgEl.dataset.triedPreview) {
+                imgEl.dataset.triedPreview = '1';
+                imgEl.src = safePreview;
+                return;
+            }
+            imgEl.onerror = null;
+            imgEl.src = 'https://placehold.co/600x375/9A3412/FFFFFF?text=' + encodeURIComponent(dishName || 'BIJOU');
+        }
     </script>
 
     <style>
@@ -72,26 +89,28 @@
     <header class="sticky top-0 z-40 bg-brand-cream/95 backdrop-blur-md border-b border-orange-200/70 shadow-sm">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-2">
             <!-- Brand & Location Badge -->
-            <a href="#" class="flex items-center gap-2.5 group">
-                <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-brand-orange to-brand-terracotta flex items-center justify-center text-white shadow-md shadow-orange-600/20 group-hover:scale-105 transition-transform">
-                    <!-- Crown / Jewel Icon SVG -->
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l3.09 6.26L22 10.27l-5 4.87 1.18 6.88L12 18.77l-6.18 3.25L7 15.14 2 10.27l6.91-1.01L12 3z"/>
-                    </svg>
+            <a href="#" class="flex items-center gap-2.5 sm:gap-3 group">
+                <div class="w-11 h-11 sm:w-13 sm:h-13 rounded-2xl bg-gradient-to-br from-brand-orange to-brand-terracotta p-0.5 flex items-center justify-center text-white shadow-md shadow-orange-600/20 group-hover:scale-105 transition-transform overflow-hidden shrink-0">
+                    <img 
+                        src="LOGO.jpg" 
+                        alt="Logo Restaurant BIJOU" 
+                        onerror="handleImgError(this, 'watermarked_img_1314931339274526504.jpg', 'BIJOU')"
+                        class="w-full h-full object-cover rounded-[14px]"
+                    />
                 </div>
                 <div>
-                    <div class="flex items-center gap-2">
+                    <div class="flex items-center gap-2 flex-wrap">
                         <span class="font-serif font-extrabold text-xl sm:text-2xl tracking-tight text-brand-dark">BIJOU</span>
-                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800">
-                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping"></span>
-                            Ouvert
+                        <span id="status-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800">
+                            <span id="status-dot" class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping"></span>
+                            <span id="status-text">Ouvert (8h - 17h)</span>
                         </span>
                     </div>
                     <p class="text-xs text-stone-600 flex items-center gap-1 font-medium">
                         <svg class="w-3.5 h-3.5 text-brand-orange shrink-0" fill="currentColor" viewBox="0 0 20 20">
                             <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
                         </svg>
-                        Grand Gbapleu, Man
+                        Grand Gbapleu, Man • 08h – 17h
                     </p>
                 </div>
             </a>
@@ -126,7 +145,7 @@
                     <div class="lg:col-span-7 space-y-5">
                         <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/15 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-orange-200">
                             <span>🔥</span>
-                            <span>Cuisine ivoirienne authentique • Grand Gbapleu</span>
+                            <span>Cuisine ivoirienne • Grand Gbapleu • Ouvert 8h à 17h</span>
                         </div>
 
                         <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
@@ -151,12 +170,12 @@
                         <!-- Trust Badges -->
                         <div class="grid grid-cols-3 gap-2 sm:gap-4 pt-3 border-t border-white/10 text-xs sm:text-sm">
                             <div class="flex items-center gap-2 text-stone-200">
-                                <span class="text-lg">🛵</span>
-                                <span>Livraison Grand Gbapleu & Man</span>
+                                <span class="text-lg">🕒</span>
+                                <span>Ouvert tous les jours : 8h – 17h</span>
                             </div>
                             <div class="flex items-center gap-2 text-stone-200">
-                                <span class="text-lg">🍲</span>
-                                <span>Plats dès 1 500 FCFA</span>
+                                <span class="text-lg">🛵</span>
+                                <span>Livraison Grand Gbapleu & Man</span>
                             </div>
                             <div class="flex items-center gap-2 text-stone-200">
                                 <span class="text-lg">💳</span>
@@ -225,8 +244,15 @@
             <div class="flex items-start gap-3.5">
                 <div class="w-11 h-11 rounded-2xl bg-orange-100 text-brand-orange flex items-center justify-center shrink-0 text-xl">📍</div>
                 <div>
-                    <h3 class="font-bold text-base text-brand-dark">Adresse du Restaurant</h3>
-                    <p class="text-sm text-stone-600 mt-0.5">Quartier <strong>Grand Gbapleu</strong>, Man — Côte d'Ivoire. Sur place, à emporter ou en livraison.</p>
+                    <h3 class="font-bold text-base text-brand-dark">Adresse & Horaires</h3>
+                    <p class="text-sm text-stone-600 mt-0.5">Quartier <strong>Grand Gbapleu</strong>, Man. Ouvert de <strong>08h00 à 17h00</strong> (sur place, à emporter ou en livraison).</p>
+                </div>
+            </div>
+            <div class="flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center shrink-0 text-xl">🕒</div>
+                <div>
+                    <h3 class="font-bold text-base text-brand-dark">Horaires d'ouverture</h3>
+                    <p class="text-sm text-stone-600 mt-0.5">Service continu de <strong>08h00 à 17h00</strong> (repas chauds et livraisons).</p>
                 </div>
             </div>
             <div class="flex items-start gap-3.5">
@@ -249,13 +275,22 @@
     <!-- ==================== FOOTER ==================== -->
     <footer class="bg-brand-dark text-stone-300 pt-10 pb-28 sm:pb-12 border-t border-stone-800">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
-            <div>
-                <div class="flex items-center justify-center sm:justify-start gap-2">
-                    <span class="font-serif font-extrabold text-2xl text-white">BIJOU</span>
-                    <span class="text-xs bg-brand-orange/20 text-orange-300 border border-orange-500/30 px-2.5 py-0.5 rounded-full font-semibold">Grand Gbapleu</span>
+            <div class="flex flex-col sm:flex-row items-center gap-4">
+                <img 
+                    src="LOGO.jpg" 
+                    alt="Logo Restaurant BIJOU" 
+                    onerror="handleImgError(this, 'watermarked_img_1314931339274526504.jpg', 'BIJOU')"
+                    class="w-16 h-16 rounded-2xl object-cover border-2 border-orange-500/40 shadow-lg shrink-0"
+                />
+                <div>
+                    <div class="flex items-center justify-center sm:justify-start gap-2">
+                        <span class="font-serif font-extrabold text-2xl text-white">BIJOU</span>
+                        <span class="text-xs bg-brand-orange/20 text-orange-300 border border-orange-500/30 px-2.5 py-0.5 rounded-full font-semibold">Grand Gbapleu</span>
+                    </div>
+                    <p class="text-sm text-stone-400 mt-1.5">Restaurant & Service Traiteur • Man, Côte d'Ivoire</p>
+                    <p class="text-xs text-orange-300 font-semibold mt-1">🕒 Ouvert de 08h00 à 17h00</p>
+                    <p class="text-sm text-stone-300 mt-1 font-medium">WhatsApp : <a href="https://wa.me/2250714813034" target="_blank" class="text-emerald-400 hover:underline font-bold">07 14 81 30 34</a></p>
                 </div>
-                <p class="text-sm text-stone-400 mt-2">Restaurant & Service Traiteur • Man, Côte d'Ivoire</p>
-                <p class="text-sm text-stone-300 mt-1 font-medium">WhatsApp : <a href="https://wa.me/2250714813034" target="_blank" class="text-emerald-400 hover:underline font-bold">07 14 81 30 34</a></p>
             </div>
 
             <div class="flex flex-col items-center sm:items-end gap-2">
@@ -495,7 +530,7 @@
                 price: 1500,
                 category: 'local',
                 badge: 'Spécialité',
-                image: 'FONIO 4.jpg',
+                image: 'FONIO 3.jpg',
                 previewImage: 'image_generation_content/177986951546952752',
                 description: 'Céréale traditionnelle légère et savoureuse accompagnée de légumes sautés et sauce parfumée.',
                 emoji: '🌾',
@@ -575,24 +610,6 @@
         let cart = [];
         let currentFilter = 'all';
         let pendingOptionItem = null;
-
-        // Encode les espaces et apostrophes pour GitHub/Vercel (ex: "FOUTOU 1.jpg" -> "FOUTOU%201.jpg")
-        function resolveImgUrl(path) {
-            if (!path) return '';
-            return encodeURI(path).replace(/'/g, '%27');
-        }
-
-        // Gestion de secours à deux niveaux : fichier GitHub -> aperçu HD intégré -> bannière illustrée
-        function handleImgError(imgEl, previewSrc, dishName) {
-            const safePreview = resolveImgUrl(previewSrc);
-            if (safePreview && !imgEl.dataset.triedPreview) {
-                imgEl.dataset.triedPreview = '1';
-                imgEl.src = safePreview;
-                return;
-            }
-            imgEl.onerror = null;
-            imgEl.src = `https://placehold.co/600x375/9A3412/FFFFFF?text=${encodeURIComponent(dishName)}`;
-        }
 
         // Format currency in FCFA
         function formatFCFA(amount) {
@@ -930,62 +947,16 @@
             const mode = document.querySelector('input[name="order-mode"]:checked').value;
             const addrWrapper = document.getElementById('address-wrapper');
             if (mode === 'Livraison') {
-                addrWrapper.classList.remove('hidden');
-            } else {
-                addrWrapper.classList.add('hidden');
-            }
-        }
-
-        // Toast Feedback
-        let toastTimeout;
-        function showToast(msg) {
-            const toast = document.getElementById('toast');
-            document.getElementById('toast-message').textContent = msg;
-            toast.classList.remove('opacity-0', '-translate-y-4');
-            clearTimeout(toastTimeout);
-            toastTimeout = setTimeout(() => {
-                toast.classList.add('opacity-0', '-translate-y-4');
-            }, 2200);
-        }
-
-        // Direct WhatsApp Checkout
-        function checkoutWhatsApp() {
-            if (cart.length === 0) return;
-
-            const name = document.getElementById('cust-name').value.trim();
-            const mode = document.querySelector('input[name="order-mode"]:checked').value;
-            const address = document.getElementById('cust-address').value.trim();
-            const payment = document.getElementById('payment-method').value;
-            const errorEl = document.getElementById('checkout-error');
-
-            if (!name || (mode === 'Livraison' && !address)) {
-                errorEl.classList.remove('hidden');
-                return;
-            }
-            errorEl.classList.add('hidden');
-
-            const totalAmount = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
-
-            // Build clean French WhatsApp order summary
-            let lines = [
-                `🍽️ *NOUVELLE COMMANDE — RESTAURANT BIJOU*`,
-                `📍 *Lieu :* Grand Gbapleu, Man`,
-                `--------------------------------`,
-                `👤 *Client :* ${name}`,
-                `🛵 *Mode :* ${mode}`
-            ];
-
-            if (mode === 'Livraison') {
-                lines.push(`🏠 *Adresse / Repère :* ${address}`);
+                lines.push(`🏠 *Quartier / Repère :* ${address}`);
             }
 
             lines.push(`💳 *Paiement :* ${payment}`);
             lines.push(`--------------------------------`);
-            lines.push(`🛒 *DÉTAIL DE LA COMMANDE :*`);
+            lines.push(`🍲 *DÉTAIL DES PLATS :*`);
 
             cart.forEach(item => {
-                const optionText = item.option ? ` [Accompagnement : ${item.option}]` : '';
-                lines.push(`• ${item.qty}x ${item.name}${optionText} — *${formatFCFA(item.price * item.qty)}*`);
+                const optionText = item.option ? ` (${item.option})` : '';
+                lines.push(`• ${item.qty}x ${item.name}${optionText} — ${formatFCFA(item.price * item.qty)}`);
             });
 
             lines.push(`--------------------------------`);
@@ -995,12 +966,34 @@
 
             const message = encodeURIComponent(lines.join('\n'));
             const whatsappUrl = `https://wa.me/2250714813034?text=${message}`;
-
             window.open(whatsappUrl, '_blank', 'noopener');
+        }
+
+        // Met à jour automatiquement le badge Ouvert (8h - 17h) / Fermé selon l'heure actuelle
+        function updateOpeningStatus() {
+            const now = new Date();
+            const hour = now.getHours();
+            const isOpen = hour >= 8 && hour < 17;
+            const badge = document.getElementById('status-badge');
+            const dot = document.getElementById('status-dot');
+            const text = document.getElementById('status-text');
+
+            if (!badge || !dot || !text) return;
+
+            if (isOpen) {
+                badge.className = 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800';
+                dot.className = 'w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping';
+                text.textContent = 'Ouvert (8h - 17h)';
+            } else {
+                badge.className = 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-red-100 text-red-800';
+                dot.className = 'w-1.5 h-1.5 rounded-full bg-red-500';
+                text.textContent = 'Fermé • 8h - 17h';
+            }
         }
 
         // Initialize on load
         window.addEventListener('DOMContentLoaded', () => {
+            updateOpeningStatus();
             const heroVisual = document.getElementById('hero-dish-visual');
             const featuredDish = MENU_ITEMS.find(i => i.id === 'poulet-braise');
             if (heroVisual && featuredDish) {
