@@ -81,6 +81,21 @@
         .animate-pulse-soft {
             animation: pulse-soft 2.5s infinite ease-in-out;
         }
+        @keyframes alert-blink {
+            0%, 100% {
+                opacity: 1;
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(234, 88, 12, 0.55);
+            }
+            50% {
+                opacity: 0.45;
+                transform: scale(1.03);
+                box-shadow: 0 0 18px 4px rgba(220, 38, 38, 0.45);
+            }
+        }
+        .animate-alert-blink {
+            animation: alert-blink 1.1s infinite ease-in-out;
+        }
     </style>
 </head>
 <body class="bg-brand-cream text-brand-dark antialiased pb-24 selection:bg-brand-orange selection:text-white">
@@ -216,17 +231,20 @@
         <!-- Section Title & Category Filter Pills -->
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
             <div>
-                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-orange">La Carte du Jour</span>
+                <div class="inline-flex items-center gap-2 bg-gradient-to-r from-red-600 to-brand-orange text-white px-4 py-1.5 rounded-2xl shadow-md animate-alert-blink mb-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-white animate-ping"></span>
+                    <span class="font-serif text-lg sm:text-2xl font-extrabold uppercase tracking-wider">MENU DU JOUR</span>
+                </div>
                 <h2 class="font-serif text-2xl sm:text-3xl font-extrabold text-brand-dark mt-0.5">Nos Plats & Grillades</h2>
             </div>
 
             <!-- Filter Buttons -->
             <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist">
                 <button onclick="filterMenu('all')" data-filter="all" class="filter-btn active whitespace-nowrap px-4 py-2.5 rounded-2xl text-sm font-bold bg-brand-orange text-white shadow-sm transition-all">
-                    Tous (8)
+                    Tous (9)
                 </button>
                 <button onclick="filterMenu('local')" data-filter="local" class="filter-btn whitespace-nowrap px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-stone-700 border border-orange-200/80 hover:border-brand-orange transition-all">
-                    🍲 Spécialités locales (4)
+                    🍲 Spécialités locales (5)
                 </button>
                 <button onclick="filterMenu('grillades')" data-filter="grillades" class="filter-btn whitespace-nowrap px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-stone-700 border border-orange-200/80 hover:border-brand-orange transition-all">
                     🍗 Grillades & Poulets (2)
@@ -699,6 +717,18 @@
                 image: 'TCHEP.jpg',
                 previewImage: 'image_generation_content/10875921978092582584',
                 description: "Riz rouge parfumé cuisiné façon thiéboudienne, accompagné d'une cuisse de poulet dorée et de légumes fondants.",
+                emoji: '🍛',
+                requiresOption: false
+            },
+            {
+                id: 'tchep-poisson',
+                name: 'Tchêp au poisson',
+                price: 1500,
+                category: 'local',
+                badge: 'Authentique',
+                image: 'TCHEP AU POISSON.jpg',
+                previewImage: 'image_generation_content/10875921978092582584',
+                description: "Riz rouge sénégalais parfumé cuisiné au poisson frais, accompagné de carottes, gombo, aubergine et piment doux.",
                 emoji: '🍛',
                 requiresOption: false
             },
