@@ -4,7 +4,76 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BIJOU — Restaurant & Livraison à Grand Gbapleu (Man)</title>
-    <meta name="description" content="Commandez les meilleurs plats ivoiriens chez BIJOU à Grand Gbapleu : Tchêp au poulet, Foutou, Fonio, Poisson braisé, Poulet Mayo, Poulet braisé, Placali. Livraison rapide via WhatsApp.">
+    <meta name="description" content="Commandez les meilleurs plats ivoiriens chez Restaurant BIJOU à Grand Gbapleu (Man) : Tchêp au poulet, Tchêp au poisson, Foutou, Fonio, Poisson braisé, Poulet Mayo, Poulet braisé et Placali. Ouvert de 8h à 17h. Livraison rapide via WhatsApp au 07 14 81 30 43.">
+    <meta name="keywords" content="Restaurant BIJOU, Restaurant Man, Grand Gbapleu, livraison repas Man, Tchêp Man, Poulet braisé Man, Poulet Mayo Man, Placali Man, Foutou Man, restaurant Côte d'Ivoire">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://soroboss0.github.io/bijou-restaurant/">
+
+    <!-- Open Graph / WhatsApp / Facebook Preview -->
+    <meta property="og:type" content="restaurant">
+    <meta property="og:site_name" content="Restaurant BIJOU">
+    <meta property="og:title" content="BIJOU — Restaurant & Livraison à Grand Gbapleu (Man)">
+    <meta property="og:description" content="Tchêp au poulet (2 000 F), Tchêp au poisson (1 500 F), Foutou, Placali, Poulet Mayo & Braisé (3 000 F). Commandez en ligne et recevez votre repas chaud à Man !">
+    <meta property="og:url" content="https://soroboss0.github.io/bijou-restaurant/">
+    <meta property="og:image" content="https://soroboss0.github.io/bijou-restaurant/LOGO.jpg">
+    <meta property="og:locale" content="fr_CI">
+
+    <!-- Données structurées Google (Schema.org Restaurant) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Restaurant BIJOU",
+      "image": "https://soroboss0.github.io/bijou-restaurant/LOGO.jpg",
+      "url": "https://soroboss0.github.io/bijou-restaurant/",
+      "telephone": "+2250714813043",
+      "servesCuisine": ["Ivoirienne", "Africaine", "Grillades"],
+      "priceRange": "1500 FCFA - 3000 FCFA",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Grand Gbapleu",
+        "addressLocality": "Man",
+        "addressRegion": "Tonkpi",
+        "addressCountry": "CI"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      ],
+      "hasMenu": {
+        "@type": "Menu",
+        "hasMenuSection": [
+          {
+            "@type": "MenuSection",
+            "name": "Menu du Jour",
+            "hasMenuItem": [
+              { "@type": "MenuItem", "name": "Tchêp au poulet", "offers": { "@type": "Offer", "price": "2000", "priceCurrency": "XOF" } },
+              { "@type": "MenuItem", "name": "Tchêp au poisson", "offers": { "@type": "Offer", "price": "1500", "priceCurrency": "XOF" } },
+              { "@type": "MenuItem", "name": "Foutou", "offers": { "@type": "Offer", "price": "1500", "priceCurrency": "XOF" } },
+              { "@type": "MenuItem", "name": "Fonio", "offers": { "@type": "Offer", "price": "1500", "priceCurrency": "XOF" } },
+              { "@type": "MenuItem", "name": "Poisson braisé", "offers": { "@type": "Offer", "price": "1500", "priceCurrency": "XOF" } },
+              { "@type": "MenuItem", "name": "Soupe de poisson", "offers": { "@type": "Offer", "price": "1500", "priceCurrency": "XOF" } },
+              { "@type": "MenuItem", "name": "Poulet Mayo", "offers": { "@type": "Offer", "price": "3000", "priceCurrency": "XOF" } },
+              { "@type": "MenuItem", "name": "Poulet braisé", "offers": { "@type": "Offer", "price": "3000", "priceCurrency": "XOF" } },
+              { "@type": "MenuItem", "name": "Bon Placali", "offers": { "@type": "Offer", "price": "1500", "priceCurrency": "XOF" } }
+            ]
+          }
+        ]
+      }
+    }
+    </script>
     
     <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -390,7 +459,7 @@
             <div id="manager-dashboard-view" class="hidden flex-1 flex-col overflow-hidden">
                 <div class="px-5 py-3 bg-white border-b border-orange-200/70 flex items-center justify-between gap-2">
                     <div>
-                        <span id="manager-available-count" class="text-xs font-extrabold text-emerald-700 bg-emerald-100 px-2.5 py-1 rounded-full">8 / 8 plats disponibles</span>
+                        <span id="manager-available-count" class="text-xs font-extrabold text-emerald-700 bg-emerald-100 px-2.5 py-1 rounded-full">9 / 9 plats disponibles</span>
                     </div>
                     <div class="flex items-center gap-1.5">
                         <button onclick="setAllDishesAvailability(true)" class="text-xs font-bold px-2.5 py-1.5 rounded-xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100 border border-emerald-200">
