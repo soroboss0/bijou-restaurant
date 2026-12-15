@@ -4,82 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BIJOU — Restaurant & Livraison à Grand Gbapleu (Man)</title>
-    <meta name="description" content="Commandez les meilleurs plats ivoiriens chez Restaurant BIJOU à Grand Gbapleu (Man) : Tchêp au poulet, Tchêp au poisson, Foutou, Fonio, Poisson braisé, Poulet Mayo, Poulet braisé et Placali. Ouvert de 8h à 17h. Livraison rapide via WhatsApp au 07 14 81 30 43.">
-    <meta name="keywords" content="Restaurant BIJOU, Restaurant Man, Grand Gbapleu, livraison repas Man, Tchêp Man, Poulet braisé Man, Poulet Mayo Man, Placali Man, Foutou Man, restaurant Côte d'Ivoire">
-    <meta name="robots" content="index, follow">
+    <meta name="description" content="Commandez vos plats faits maison chez BIJOU Restaurant à Grand Gbapleu (Man) : Tchêp au poulet, Foutou, Fonio, Poisson braisé, Poulet Mayo, Poulet braisé et bon Placali. Livraison rapide.">
+    <meta name="theme-color" content="#140C08">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="BIJOU Restaurant">
     <link rel="canonical" href="https://soroboss0.github.io/bijou-restaurant/">
+    <link id="bijou-manifest-link" rel="manifest" href="">
+    <link id="bijou-apple-icon" rel="apple-touch-icon" href="">
 
-    <!-- Open Graph / WhatsApp / Facebook Preview -->
-    <meta property="og:type" content="restaurant">
-    <meta property="og:site_name" content="Restaurant BIJOU">
-    <meta property="og:title" content="BIJOU — Restaurant & Livraison à Grand Gbapleu (Man)">
-    <meta property="og:description" content="Tchêp au poulet (2 000 F), Tchêp au poisson (1 500 F), Foutou, Placali, Poulet Mayo & Braisé (3 000 F). Commandez en ligne et recevez votre repas chaud à Man !">
-    <meta property="og:url" content="https://soroboss0.github.io/bijou-restaurant/">
-    <meta property="og:image" content="https://soroboss0.github.io/bijou-restaurant/LOGO.jpg">
-    <meta property="og:locale" content="fr_CI">
-
-    <!-- Données structurées Google (Schema.org Restaurant) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Restaurant",
-      "name": "Restaurant BIJOU",
-      "image": "https://soroboss0.github.io/bijou-restaurant/LOGO.jpg",
-      "url": "https://soroboss0.github.io/bijou-restaurant/",
-      "telephone": "+2250714813043",
-      "servesCuisine": ["Ivoirienne", "Africaine", "Grillades"],
-      "priceRange": "1500 FCFA - 3000 FCFA",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Grand Gbapleu",
-        "addressLocality": "Man",
-        "addressRegion": "Tonkpi",
-        "addressCountry": "CI"
-      },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday"
-          ],
-          "opens": "08:00",
-          "closes": "17:00"
-        }
-      ],
-      "hasMenu": {
-        "@type": "Menu",
-        "hasMenuSection": [
-          {
-            "@type": "MenuSection",
-            "name": "Menu du Jour",
-            "hasMenuItem": [
-              { "@type": "MenuItem", "name": "Tchêp au poulet", "offers": { "@type": "Offer", "price": "2000", "priceCurrency": "XOF" } },
-              { "@type": "MenuItem", "name": "Tchêp au poisson", "offers": { "@type": "Offer", "price": "1500", "priceCurrency": "XOF" } },
-              { "@type": "MenuItem", "name": "Foutou", "offers": { "@type": "Offer", "price": "1500", "priceCurrency": "XOF" } },
-              { "@type": "MenuItem", "name": "Fonio", "offers": { "@type": "Offer", "price": "1500", "priceCurrency": "XOF" } },
-              { "@type": "MenuItem", "name": "Poisson braisé", "offers": { "@type": "Offer", "price": "1500", "priceCurrency": "XOF" } },
-              { "@type": "MenuItem", "name": "Soupe de poisson", "offers": { "@type": "Offer", "price": "1500", "priceCurrency": "XOF" } },
-              { "@type": "MenuItem", "name": "Poulet Mayo", "offers": { "@type": "Offer", "price": "3000", "priceCurrency": "XOF" } },
-              { "@type": "MenuItem", "name": "Poulet braisé", "offers": { "@type": "Offer", "price": "3000", "priceCurrency": "XOF" } },
-              { "@type": "MenuItem", "name": "Bon Placali", "offers": { "@type": "Offer", "price": "1500", "priceCurrency": "XOF" } }
-            ]
-          }
-        ]
-      }
-    }
-    </script>
-    
-    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <!-- Polices Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -87,206 +28,136 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Playfair Display', 'serif'],
                     },
                     colors: {
-                        brand: {
-                            cream: '#FDF8F3',
-                            sand: '#F5ECE2',
-                            orange: '#EA580C',
-                            amber: '#D97706',
-                            terracotta: '#9A3412',
-                            dark: '#1C1917',
-                            whatsapp: '#16A34A'
+                        bijou: {
+                            dark: '#140C08',
+                            card: '#1F140E',
+                            gold: '#D97706',
+                            amber: '#F59E0B',
+                            cream: '#FFFBEB',
                         }
                     }
                 }
             }
         }
-
-        // Fonctions utilitaires d'images définies dès le <head> pour éviter tout ReferenceError sur onerror
-        function resolveImgUrl(path) {
-            if (!path) return '';
-            return encodeURI(path).replace(/'/g, '%27');
-        }
-
-        function handleImgError(imgEl, previewSrc, dishName) {
-            const safePreview = resolveImgUrl(previewSrc);
-            if (safePreview && !imgEl.dataset.triedPreview) {
-                imgEl.dataset.triedPreview = '1';
-                imgEl.src = safePreview;
-                return;
-            }
-            imgEl.onerror = null;
-            imgEl.src = 'https://placehold.co/600x375/9A3412/FFFFFF?text=' + encodeURIComponent(dishName || 'BIJOU');
-        }
     </script>
-
-    <style>
-        /* Custom scrollbar & subtle animations */
-        ::-webkit-scrollbar {
-            width: 6px;
-            height: 6px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #FDF8F3;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #FDBA74;
-            border-radius: 9999px;
-        }
-        .no-scrollbar::-webkit-scrollbar {
-            display: none;
-        }
-        .no-scrollbar {
-            -ms-overflow-style: none;
-            scrollbar-width: none;
-        }
-        @keyframes pulse-soft {
-            0%, 100% { transform: scale(1); }
-            50% { transform: scale(1.03); }
-        }
-        .animate-pulse-soft {
-            animation: pulse-soft 2.5s infinite ease-in-out;
-        }
-        @keyframes alert-blink {
-            0%, 100% {
-                opacity: 1;
-                transform: scale(1);
-                box-shadow: 0 0 0 0 rgba(234, 88, 12, 0.55);
-            }
-            50% {
-                opacity: 0.45;
-                transform: scale(1.03);
-                box-shadow: 0 0 18px 4px rgba(220, 38, 38, 0.45);
-            }
-        }
-        .animate-alert-blink {
-            animation: alert-blink 1.1s infinite ease-in-out;
-        }
-    </style>
 </head>
-<body class="bg-brand-cream text-brand-dark antialiased pb-24 selection:bg-brand-orange selection:text-white">
+<body class="bg-stone-50 text-stone-800 font-sans antialiased">
 
-    <!-- ==================== HEADER STICKY ==================== -->
-    <header class="sticky top-0 z-40 bg-brand-cream/95 backdrop-blur-md border-b border-orange-200/70 shadow-sm">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-2">
-            <!-- Brand & Location Badge -->
-            <a href="#" class="flex items-center gap-2.5 sm:gap-3 group">
-                <div class="w-11 h-11 sm:w-13 sm:h-13 rounded-2xl bg-gradient-to-br from-brand-orange to-brand-terracotta p-0.5 flex items-center justify-center text-white shadow-md shadow-orange-600/20 group-hover:scale-105 transition-transform overflow-hidden shrink-0">
-                    <img 
-                        src="LOGO.jpg" 
-                        alt="Logo Restaurant BIJOU" 
-                        onerror="handleImgError(this, 'watermarked_img_1314931339274526504.jpg', 'BIJOU')"
-                        class="w-full h-full object-cover rounded-[14px]"
-                    />
-                </div>
-                <div>
-                    <div class="flex items-center gap-2 flex-wrap">
-                        <span class="font-serif font-extrabold text-xl sm:text-2xl tracking-tight text-brand-dark">BIJOU</span>
-                        <span id="status-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800">
-                            <span id="status-dot" class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping"></span>
-                            <span id="status-text">Ouvert (8h - 17h)</span>
-                        </span>
+    <!-- ==================== EN-TÊTE (NAVBAR) ==================== -->
+    <header class="sticky top-0 z-40 bg-bijou-dark/95 backdrop-blur-md text-white border-b border-amber-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo Restaurant BIJOU -->
+                <a href="#" class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center text-white text-xl shadow-lg shadow-amber-500/30">
+                        <i class="fa-solid fa-crown"></i>
                     </div>
-                    <p class="text-xs text-stone-600 flex items-center gap-1 font-medium">
-                        <svg class="w-3.5 h-3.5 text-brand-orange shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
-                        </svg>
-                        Grand Gbapleu, Man • 08h – 17h
-                    </p>
-                </div>
-            </a>
-
-            <!-- Right Actions -->
-            <div class="flex items-center gap-2 sm:gap-3">
-                <button onclick="openManagerModal()" title="Espace Gestionnaire (Disponibilité des plats)" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-stone-700 hover:text-brand-orange bg-white border border-orange-200/80 px-3 py-2 rounded-xl shadow-2xs transition-colors">
-                    <span>🔐</span>
-                    <span class="hidden sm:inline">Gestionnaire</span>
-                </button>
-
-                <a href="https://wa.me/2250714813043" target="_blank" rel="noopener" class="hidden md:inline-flex items-center gap-1.5 text-sm font-semibold text-stone-700 hover:text-brand-orange px-3 py-2 rounded-xl transition-colors">
-                    <svg class="w-4 h-4 text-brand-whatsapp" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-                    07 14 81 30 43
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-display font-extrabold text-xl tracking-wide text-white">BIJOU</span>
+                            <span class="text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 font-bold">Ouvert (8h - 17h)</span>
+                        </div>
+                        <p class="text-xs text-stone-400">Grand Gbapleu, Man • 08h – 17h</p>
+                    </div>
                 </a>
-                
-                <button onclick="openCart()" class="relative inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-terracotta text-white font-bold text-sm px-4 py-2.5 rounded-2xl shadow-md shadow-orange-600/20 active:scale-95 transition-all">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
-                    </svg>
-                    <span>Commander</span>
-                    <span id="header-cart-badge" class="hidden bg-white text-brand-orange text-xs font-extrabold px-2 py-0.5 rounded-full">0</span>
-                </button>
+
+                <!-- Actions Header -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button type="button" onclick="triggerBijouInstall()" class="inline-flex items-center gap-2 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-400/40 text-amber-300 font-bold text-xs sm:text-sm px-3.5 py-2.5 rounded-xl transition-all">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        <span class="hidden sm:inline">Installer l'app</span>
+                        <span class="sm:hidden">App</span>
+                    </button>
+
+                    <button type="button" onclick="openManagerModal()" class="hidden md:inline-flex items-center gap-2 bg-stone-800 hover:bg-stone-700 text-stone-200 font-semibold text-xs px-3.5 py-2.5 rounded-xl border border-white/10 transition-colors">
+                        <i class="fa-solid fa-lock text-amber-400"></i>
+                        <span>Gestionnaire</span>
+                    </button>
+
+                    <a href="https://wa.me/2250714813043" target="_blank" rel="noopener" class="hidden lg:inline-flex items-center gap-2 text-xs font-bold text-emerald-400 hover:text-emerald-300 px-3 py-2">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>07 14 81 30 43</span>
+                    </a>
+
+                    <button type="button" onclick="openCartModal()" class="inline-flex items-center gap-2 bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-lg shadow-amber-600/30 transition-all">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                        <span>Commander</span>
+                        <span id="nav-cart-count" class="bg-bijou-dark text-amber-400 text-xs font-extrabold px-2 py-0.5 rounded-full">0</span>
+                    </button>
+                </div>
             </div>
         </div>
     </header>
 
     <!-- ==================== HERO SECTION ==================== -->
-    <section class="relative overflow-hidden bg-gradient-to-b from-orange-100/70 via-brand-cream to-brand-cream pt-6 pb-10 sm:pt-12 sm:pb-14">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="bg-gradient-to-br from-brand-dark via-stone-900 to-brand-terracotta rounded-3xl p-6 sm:p-10 lg:p-12 text-white shadow-xl relative overflow-hidden">
-                <!-- Decorative warm glow -->
-                <div class="absolute -top-24 -right-24 w-72 h-72 bg-brand-orange/30 rounded-full blur-3xl pointer-events-none"></div>
-                <div class="absolute -bottom-24 -left-24 w-72 h-72 bg-amber-500/20 rounded-full blur-3xl pointer-events-none"></div>
-
-                <div class="relative z-10 grid lg:grid-cols-12 gap-8 items-center">
-                    <div class="lg:col-span-7 space-y-5">
-                        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/15 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-orange-200">
-                            <span>🔥</span>
-                            <span>Cuisine ivoirienne • Grand Gbapleu • Ouvert 8h à 17h</span>
-                        </div>
-
-                        <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
-                            Le vrai goût fait maison, <span class="text-orange-400">chaud et livré</span> chez vous !
-                        </h1>
-
-                        <p class="text-stone-300 text-sm sm:text-base max-w-xl leading-relaxed">
-                            Bienvenue chez <strong class="text-white">BIJOU</strong>. Savourez nos spécialités préparées chaque jour avec passion : Tchêp au poulet, Foutou, Fonio, Poisson braisé, Poulet Mayo, Poulet braisé et bon Placali.
-                        </p>
-
-                        <div class="flex flex-wrap items-center gap-3 pt-1">
-                            <a href="#menu" class="inline-flex items-center justify-center gap-2 bg-brand-orange hover:bg-orange-500 text-white font-bold px-6 py-3.5 rounded-2xl shadow-lg shadow-orange-600/30 transition-all active:scale-95 text-sm sm:text-base">
-                                <span>Voir la carte & Commander</span>
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-                            </a>
-                            <a href="https://wa.me/2250714813043?text=Bonjour%20Restaurant%20BIJOU%2C%20je%20souhaite%20passer%20une%20commande." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-5 py-3.5 rounded-2xl transition-all text-sm sm:text-base">
-                                <svg class="w-5 h-5 text-emerald-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-                                <span>WhatsApp Direct</span>
-                            </a>
-                        </div>
-
-                        <!-- Trust Badges -->
-                        <div class="grid grid-cols-3 gap-2 sm:gap-4 pt-3 border-t border-white/10 text-xs sm:text-sm">
-                            <div class="flex items-center gap-2 text-stone-200">
-                                <span class="text-lg">🕒</span>
-                                <span>Ouvert tous les jours : 8h – 17h</span>
-                            </div>
-                            <div class="flex items-center gap-2 text-stone-200">
-                                <span class="text-lg">🛵</span>
-                                <span>Livraison Man (500 F à 1 000 F)</span>
-                            </div>
-                            <div class="flex items-center gap-2 text-stone-200">
-                                <span class="text-lg">💳</span>
-                                <span>Espèces, Wave & OM</span>
-                            </div>
-                        </div>
+    <section class="relative bg-bijou-dark text-white py-16 lg:py-24 overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(245,158,11,0.18),transparent_55%)] pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-bold">
+                        <span>🔥 Cuisine ivoirienne • Grand Gbapleu • Ouvert 8h à 17h</span>
                     </div>
 
-                    <!-- Hero Highlight Card -->
-                    <div class="lg:col-span-5">
-                        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-4 sm:p-5 space-y-4">
-                            <div class="relative rounded-2xl overflow-hidden aspect-[16/10] bg-stone-800 group cursor-pointer" id="hero-dish-visual" onclick="openLightbox('poulet-braise')">
-                                <!-- Photo du Poulet braisé chargée dynamiquement -->
+                    <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl leading-tight">
+                        Le vrai goût fait maison, <span class="text-amber-400">chaud et livré chez vous !</span>
+                    </h1>
+
+                    <p class="text-stone-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Bienvenue chez <strong>BIJOU</strong>. Savourez nos spécialités préparées chaque jour avec passion : Tchêp au poulet, Foutou, Fonio, Poisson braisé, Poulet Mayo, Poulet braisé et bon Placali.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-2">
+                        <a href="#menu-du-jour" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-amber-600 hover:bg-amber-500 text-white font-bold px-6 py-4 rounded-2xl shadow-lg shadow-amber-600/30 transition-all">
+                            <i class="fa-solid fa-utensils"></i>
+                            <span>Voir la carte & Commander</span>
+                        </a>
+                        <button type="button" onclick="handleBijouApkDownload()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-stone-800 hover:bg-stone-700 border border-amber-500/40 text-amber-300 font-bold px-6 py-4 rounded-2xl transition-all">
+                            <i class="fa-brands fa-android text-emerald-400 text-lg"></i>
+                            <span>Télécharger l'APK Android</span>
+                        </button>
+                    </div>
+
+                    <!-- Infos rapides -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4 text-xs text-stone-300">
+                        <div class="bg-white/5 border border-white/10 rounded-xl px-4 py-3">
+                            🕒 Ouvert tous les jours : <strong class="text-white">8h – 17h</strong>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-xl px-4 py-3">
+                            🛵 Livraison Man (<strong class="text-amber-400">500 F à 1 000 F</strong>)
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-xl px-4 py-3">
+                            💳 <strong class="text-white">Espèces, Wave & OM</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte vedette -->
+                <div class="lg:col-span-5">
+                    <div class="bg-bijou-card border border-amber-500/30 rounded-3xl overflow-hidden shadow-2xl">
+                        <div class="relative h-64 bg-stone-900">
+                            <img src="poulet-braise.jpg"
+                                 onerror="this.src='https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=900&q=80'"
+                                 alt="Poulet braisé - Restaurant BIJOU"
+                                 class="w-full h-full object-cover">
+                            <span class="absolute top-4 left-4 bg-amber-600 text-white text-xs font-extrabold px-3 py-1 rounded-full shadow">
+                                ⭐ Coup de cœur
+                            </span>
+                        </div>
+                        <div class="p-6 flex items-center justify-between gap-4">
+                            <div>
+                                <h2 class="font-display font-bold text-xl text-white">Poulet Mayo & Braisé</h2>
+                                <p class="text-xs text-stone-400 mt-1">Servi avec Attiéké ou Alloco au choix</p>
                             </div>
-                            <div class="flex items-center justify-between">
-                                <div>
-                                    <h3 class="font-bold text-lg text-white">Poulet Mayo & Braisé</h3>
-                                    <p class="text-xs text-orange-200">Servi avec Attiéké ou Alloco au choix</p>
-                                </div>
-                                <span class="bg-amber-400 text-brand-dark font-extrabold text-sm px-3 py-1.5 rounded-xl">
-                                    3 000 F
-                                </span>
+                            <div class="text-right">
+                                <div class="font-extrabold text-2xl text-amber-400">3 000 F</div>
+                                <button type="button" onclick="openSideChoiceModal('Poulet Mayo', 3000)" class="mt-1.5 text-xs font-bold bg-amber-600 hover:bg-amber-500 text-white px-3.5 py-2 rounded-xl transition-colors">
+                                    Commander
+                                </button>
                             </div>
                         </div>
                     </div>
@@ -295,854 +166,467 @@
         </div>
     </section>
 
-    <!-- ==================== MENU SECTION ==================== -->
-    <main id="menu" class="max-w-6xl mx-auto px-4 sm:px-6 pt-2 pb-12">
-        <!-- Section Title & Category Filter Pills -->
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
-            <div>
-                <div class="inline-flex items-center gap-2 bg-gradient-to-r from-red-600 to-brand-orange text-white px-4 py-1.5 rounded-2xl shadow-md animate-alert-blink mb-2">
-                    <span class="w-2.5 h-2.5 rounded-full bg-white animate-ping"></span>
-                    <span class="font-serif text-lg sm:text-2xl font-extrabold uppercase tracking-wider">MENU DU JOUR</span>
-                </div>
-                <h2 class="font-serif text-2xl sm:text-3xl font-extrabold text-brand-dark mt-0.5">Nos Plats & Grillades</h2>
+    <!-- ==================== MENU DU JOUR ==================== -->
+    <section id="menu-du-jour" class="py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-amber-600 font-extrabold text-xs uppercase tracking-widest">Menu du Jour</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-stone-900 mt-2">Nos Plats & Grillades</h2>
+                <p class="text-stone-600 text-sm sm:text-base mt-2">Choisissez vos plats chauds préparés le jour même à Grand Gbapleu, Man.</p>
             </div>
 
-            <!-- Filter Buttons -->
-            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist">
-                <button onclick="filterMenu('all')" data-filter="all" class="filter-btn active whitespace-nowrap px-4 py-2.5 rounded-2xl text-sm font-bold bg-brand-orange text-white shadow-sm transition-all">
+            <!-- Filtres catégories -->
+            <div class="flex flex-wrap items-center justify-center gap-2 mb-10" id="menu-filters">
+                <button type="button" onclick="filterMenu('all')" data-cat="all" class="cat-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-bijou-dark text-white shadow">
                     Tous (9)
                 </button>
-                <button onclick="filterMenu('local')" data-filter="local" class="filter-btn whitespace-nowrap px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-stone-700 border border-orange-200/80 hover:border-brand-orange transition-all">
+                <button type="button" onclick="filterMenu('local')" data-cat="local" class="cat-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-stone-700 border border-stone-200 hover:border-amber-500">
                     🍲 Spécialités locales (5)
                 </button>
-                <button onclick="filterMenu('grillades')" data-filter="grillades" class="filter-btn whitespace-nowrap px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-stone-700 border border-orange-200/80 hover:border-brand-orange transition-all">
+                <button type="button" onclick="filterMenu('grill')" data-cat="grill" class="cat-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-stone-700 border border-stone-200 hover:border-amber-500">
                     🍗 Grillades & Poulets (2)
                 </button>
-                <button onclick="filterMenu('poissons')" data-filter="poissons" class="filter-btn whitespace-nowrap px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-stone-700 border border-orange-200/80 hover:border-brand-orange transition-all">
+                <button type="button" onclick="filterMenu('fish')" data-cat="fish" class="cat-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-stone-700 border border-stone-200 hover:border-amber-500">
                     🐟 Poissons (2)
                 </button>
             </div>
-        </div>
 
-        <!-- Menu Grid -->
-        <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
-            <!-- Rendered dynamically by JS -->
+            <!-- Grille des plats -->
+            <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Cartes injectées par JavaScript -->
+            </div>
         </div>
-    </main>
+    </section>
 
-    <!-- ==================== INFO & LOCATION BANNER ==================== -->
-    <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-12">
-        <div class="bg-brand-sand/80 border border-orange-200/80 rounded-3xl p-6 sm:p-8 grid md:grid-cols-3 gap-6 items-center">
-            <div class="flex items-start gap-3.5">
-                <div class="w-11 h-11 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center shrink-0 text-xl">🛵</div>
-                <div>
-                    <h3 class="font-bold text-base text-brand-dark">Tarifs de livraison</h3>
-                    <p class="text-sm text-stone-600 mt-0.5"><strong>500 F</strong> à Grand Gbapleu, <strong>700 F</strong> au Centre-ville, et <strong>1 000 F</strong> pour les quartiers éloignés.</p>
+    <!-- ==================== BANNIÈRE APPLICATION MOBILE BIJOU ==================== -->
+    <section class="py-14 bg-bijou-dark text-white border-t border-amber-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-bijou-card border border-amber-500/30 rounded-3xl p-6 sm:p-10 flex flex-col lg:flex-row items-center justify-between gap-8">
+                <div class="space-y-3 text-center lg:text-left max-w-2xl">
+                    <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold uppercase">
+                        Application Mobile BIJOU Restaurant
+                    </span>
+                    <h3 class="font-display font-extrabold text-2xl sm:text-3xl">
+                        Commandez encore plus vite depuis votre téléphone !
+                    </h3>
+                    <p class="text-stone-300 text-sm leading-relaxed">
+                        Installez l'application officielle <strong>BIJOU Restaurant</strong> sur votre écran d'accueil (Android & iPhone) ou téléchargez directement le fichier <strong>.APK Android</strong> pour passer vos commandes en 1 clic à Man.
+                    </p>
                 </div>
-            </div>
-            <div class="flex items-start gap-3.5">
-                <div class="w-11 h-11 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center shrink-0 text-xl">🕒</div>
-                <div>
-                    <h3 class="font-bold text-base text-brand-dark">Horaires d'ouverture</h3>
-                    <p class="text-sm text-stone-600 mt-0.5">Service continu de <strong>08h00 à 17h00</strong> (repas chauds et livraisons).</p>
-                </div>
-            </div>
-            <div class="flex items-start gap-3.5">
-                <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 text-xl">💬</div>
-                <div>
-                    <h3 class="font-bold text-base text-brand-dark">Commande WhatsApp</h3>
-                    <p class="text-sm text-stone-600 mt-0.5">Réponse rapide au <a href="https://wa.me/2250714813043" target="_blank" class="font-bold text-brand-whatsapp underline">07 14 81 30 43</a>. Confirmation immédiate de votre repas.</p>
-                </div>
-            </div>
-            <div class="flex items-start gap-3.5">
-                <div class="w-11 h-11 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0 text-xl">⚡</div>
-                <div>
-                    <h3 class="font-bold text-base text-brand-dark">Paiement Flexible</h3>
-                    <p class="text-sm text-stone-600 mt-0.5">Réglez en <strong>Espèces</strong> à la réception ou par <strong>Wave / Orange Money</strong>.</p>
+                <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
+                    <button type="button" onclick="triggerBijouInstall()" class="px-6 py-4 rounded-2xl bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm shadow-lg transition-all flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-download"></i>
+                        <span>Installer l'app (PWA)</span>
+                    </button>
+                    <button type="button" onclick="handleBijouApkDownload()" class="px-6 py-4 rounded-2xl bg-stone-900 hover:bg-stone-800 border border-white/15 text-white font-bold text-sm transition-all flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-android text-emerald-400 text-lg"></i>
+                        <span>Télécharger .APK</span>
+                    </button>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ==================== FOOTER ==================== -->
-    <footer class="bg-brand-dark text-stone-300 pt-10 pb-28 sm:pb-12 border-t border-stone-800">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
-            <div class="flex flex-col sm:flex-row items-center gap-4">
-                <img 
-                    src="LOGO.jpg" 
-                    alt="Logo Restaurant BIJOU" 
-                    onerror="handleImgError(this, 'watermarked_img_1314931339274526504.jpg', 'BIJOU')"
-                    class="w-16 h-16 rounded-2xl object-cover border-2 border-orange-500/40 shadow-lg shrink-0"
-                />
-                <div>
-                    <div class="flex items-center justify-center sm:justify-start gap-2">
-                        <span class="font-serif font-extrabold text-2xl text-white">BIJOU</span>
-                        <span class="text-xs bg-brand-orange/20 text-orange-300 border border-orange-500/30 px-2.5 py-0.5 rounded-full font-semibold">Grand Gbapleu</span>
-                    </div>
-                    <p class="text-sm text-stone-400 mt-1.5">Restaurant & Service Traiteur • Man, Côte d'Ivoire</p>
-                    <p class="text-xs text-orange-300 font-semibold mt-1">🕒 Ouvert de 08h00 à 17h00</p>
-                    <p class="text-sm text-stone-300 mt-1 font-medium">WhatsApp : <a href="https://wa.me/2250714813043" target="_blank" class="text-emerald-400 hover:underline font-bold">07 14 81 30 43</a></p>
+    <!-- ==================== INFOS PRATIQUES & FOOTER ==================== -->
+    <footer class="bg-stone-950 text-stone-300 pt-14 pb-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pb-12 border-b border-white/10">
+                <div class="bg-stone-900/80 p-5 rounded-2xl border border-white/5">
+                    <div class="text-xl mb-2">🛵</div>
+                    <h4 class="font-bold text-white text-sm">Tarifs de livraison</h4>
+                    <p class="text-xs text-stone-400 mt-1">500 F à Grand Gbapleu, 700 F au Centre-ville, et 1 000 F pour les quartiers éloignés.</p>
+                </div>
+                <div class="bg-stone-900/80 p-5 rounded-2xl border border-white/5">
+                    <div class="text-xl mb-2">🕒</div>
+                    <h4 class="font-bold text-white text-sm">Horaires d'ouverture</h4>
+                    <p class="text-xs text-stone-400 mt-1">Service continu de 08h00 à 17h00 (repas chauds et livraisons).</p>
+                </div>
+                <div class="bg-stone-900/80 p-5 rounded-2xl border border-white/5">
+                    <div class="text-xl mb-2">💬</div>
+                    <h4 class="font-bold text-white text-sm">Commande WhatsApp</h4>
+                    <p class="text-xs text-stone-400 mt-1">Réponse rapide au 07 14 81 30 43. Confirmation immédiate de votre repas.</p>
+                </div>
+                <div class="bg-stone-900/80 p-5 rounded-2xl border border-white/5">
+                    <div class="text-xl mb-2">⚡</div>
+                    <h4 class="font-bold text-white text-sm">Paiement Flexible</h4>
+                    <p class="text-xs text-stone-400 mt-1">Réglez en Espèces à la réception ou par Wave / Orange Money.</p>
                 </div>
             </div>
 
-            <div class="flex flex-col items-center sm:items-end gap-2">
-                <div class="flex flex-wrap items-center justify-center sm:justify-end gap-2">
-                    <button onclick="openManagerModal()" class="inline-flex items-center gap-1.5 bg-orange-500/15 hover:bg-orange-500/25 border border-orange-500/30 px-3.5 py-1.5 rounded-full text-xs font-bold text-orange-300 transition-colors">
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-400">
+                <div>
+                    <strong class="text-white">BIJOU Grand Gbapleu</strong> • Restaurant & Service Traiteur • Man, Côte d'Ivoire
+                </div>
+                <div class="flex items-center gap-4">
+                    <button type="button" onclick="openManagerModal()" class="text-amber-400 hover:underline font-semibold">
                         🔐 Compte Gestionnaire (Menu du jour)
                     </button>
-                    <span class="inline-flex items-center gap-1.5 bg-white/5 border border-white/10 px-3.5 py-1.5 rounded-full text-xs font-semibold text-stone-300">
-                        Site conçu par <strong class="text-orange-400">SORO BOSS</strong>
-                    </span>
+                    <span>Site conçu par SORO BOSS</span>
                 </div>
-                <p class="text-xs text-stone-500">© 2026 Restaurant BIJOU. Tous droits réservés.</p>
+            </div>
+            <div class="text-center text-[11px] text-stone-500 mt-6">
+                © 2026 Restaurant BIJOU. Tous droits réservés.
             </div>
         </div>
     </footer>
 
-    <!-- ==================== MODAL: NOTIFICATION PLAT INDISPONIBLE ==================== -->
-    <div id="unavailable-modal" onclick="closeUnavailableModal()" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-xs p-4">
-        <div onclick="event.stopPropagation()" class="bg-white w-full max-w-md rounded-3xl p-6 shadow-2xl border-2 border-red-200 text-center space-y-4 animate-[fadeIn_0.2s_ease-out]">
-            <div class="w-16 h-16 rounded-full bg-red-100 text-red-600 flex items-center justify-center mx-auto text-3xl shadow-inner">
-                ⚠️
-            </div>
-            <div>
-                <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider bg-red-100 text-red-700 px-3 py-1 rounded-full">Plat indisponible aujourd'hui</span>
-                <h3 id="unavailable-dish-title" class="font-serif text-2xl font-extrabold text-brand-dark mt-2">Ce plat est épuisé</h3>
-                <p id="unavailable-dish-msg" class="text-sm text-stone-600 mt-2 leading-relaxed">
-                    Désolé ! Ce plat n'est plus disponible dans le menu du jour chez <strong>BIJOU</strong>. Veuillez choisir un autre plat disponible sur notre carte.
-                </p>
-            </div>
-            <div class="pt-1 flex flex-col sm:flex-row gap-2.5">
-                <button onclick="closeUnavailableModal()" class="w-full bg-brand-orange hover:bg-brand-terracotta text-white font-bold py-3 px-5 rounded-2xl shadow-md shadow-orange-600/20 active:scale-95 transition-all text-sm">
-                    Choisir un plat disponible
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ==================== MODAL: COMPTE GESTIONNAIRE (DISPONIBILITÉ DU JOUR) ==================== -->
-    <div id="manager-modal" onclick="closeManagerModal()" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/75 backdrop-blur-xs p-0 sm:p-4">
-        <div onclick="event.stopPropagation()" class="bg-brand-cream w-full sm:max-w-lg max-h-[92vh] rounded-t-3xl sm:rounded-3xl shadow-2xl border border-orange-200 flex flex-col overflow-hidden">
-            <!-- Header -->
-            <div class="bg-brand-dark text-white px-5 py-4 flex items-center justify-between">
-                <div class="flex items-center gap-2.5">
-                    <span class="w-9 h-9 rounded-xl bg-brand-orange text-white flex items-center justify-center text-lg">🔐</span>
-                    <div>
-                        <h3 class="font-serif font-extrabold text-lg">Compte Gestionnaire — BIJOU</h3>
-                        <p class="text-xs text-orange-200">Gestion des plats disponibles du jour</p>
-                    </div>
-                </div>
-                <button onclick="closeManagerModal()" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-                </button>
-            </div>
-
-            <!-- Login View -->
-            <div id="manager-login-view" class="p-6 space-y-4">
-                <div class="bg-orange-50 border border-orange-200 rounded-2xl p-4 text-sm text-stone-700">
-                    <p class="font-bold text-brand-dark mb-1">Accès réservé à la responsable de BIJOU</p>
-                    <p class="text-xs text-stone-600">Entrez votre code PIN gestionnaire pour activer ou désactiver les plats du jour.</p>
-                </div>
-
-                <div>
-                    <label for="manager-pin-input" class="block text-xs font-bold text-stone-700 mb-1.5">Code PIN Gestionnaire</label>
-                    <input type="password" id="manager-pin-input" inputmode="numeric" maxlength="8" placeholder="••••" onkeydown="if(event.key==='Enter') verifyManagerPin()" class="w-full px-4 py-3 rounded-2xl border-2 border-stone-300 focus:border-brand-orange outline-none text-center text-xl font-extrabold tracking-[0.4em] bg-white">
-                    <p id="manager-pin-error" class="hidden text-xs font-bold text-red-600 mt-1.5">Code PIN incorrect. Veuillez réessayer.</p>
-                </div>
-
-                <button onclick="verifyManagerPin()" class="w-full bg-brand-orange hover:bg-brand-terracotta text-white font-extrabold py-3.5 rounded-2xl shadow-md shadow-orange-600/20 active:scale-95 transition-all text-sm">
-                    Déverrouiller le Menu du Jour
-                </button>
-            </div>
-
-            <!-- Dashboard View (Liste verticale de tous les plats) -->
-            <div id="manager-dashboard-view" class="hidden flex-1 flex-col overflow-hidden">
-                <div class="px-5 py-3 bg-white border-b border-orange-200/70 flex items-center justify-between gap-2">
-                    <div>
-                        <span id="manager-available-count" class="text-xs font-extrabold text-emerald-700 bg-emerald-100 px-2.5 py-1 rounded-full">9 / 9 plats disponibles</span>
-                    </div>
-                    <div class="flex items-center gap-1.5">
-                        <button onclick="setAllDishesAvailability(true)" class="text-xs font-bold px-2.5 py-1.5 rounded-xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100 border border-emerald-200">
-                            Tout activer
-                        </button>
-                        <button onclick="setAllDishesAvailability(false)" class="text-xs font-bold px-2.5 py-1.5 rounded-xl bg-red-50 text-red-700 hover:bg-red-100 border border-red-200">
-                            Tout épuiser
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Liste verticale de tous les plats à sélectionner -->
-                <div id="manager-dishes-list" class="flex-1 overflow-y-auto p-4 space-y-2.5">
-                    <!-- Généré dynamiquement par JS -->
-                </div>
-
-                <!-- Modification rapide du code PIN -->
-                <div class="px-5 py-2.5 bg-orange-50/70 border-t border-orange-200/70 flex items-center justify-between gap-2">
-                    <span class="text-xs font-semibold text-stone-600">Changer le code PIN :</span>
-                    <div class="flex items-center gap-1.5">
-                        <input type="text" id="new-manager-pin" inputmode="numeric" maxlength="6" placeholder="Nouveau PIN" class="w-28 px-2.5 py-1 rounded-lg border border-stone-300 text-xs font-bold bg-white">
-                        <button onclick="updateManagerPin()" class="text-xs font-bold bg-stone-800 text-white px-2.5 py-1 rounded-lg hover:bg-black">Enregistrer</button>
-                    </div>
-                </div>
-
-                <div class="p-4 bg-white border-t border-orange-200/80 flex items-center justify-between gap-3">
-                    <button onclick="logoutManager()" class="px-4 py-3 rounded-2xl text-xs font-bold text-stone-600 bg-stone-100 hover:bg-stone-200">
-                        Verrouiller
-                    </button>
-                    <button onclick="closeManagerModal()" class="flex-1 bg-brand-whatsapp hover:bg-emerald-700 text-white font-extrabold py-3 px-5 rounded-2xl shadow-md text-sm">
-                        ✅ Valider le Menu du Jour
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- ==================== TOAST NOTIFICATION & FLOATING CART BAR ==================== -->
-    <div id="toast" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 bg-brand-dark text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-full shadow-xl border border-white/10 opacity-0 -translate-y-4 pointer-events-none transition-all duration-300">
-        <span id="toast-message">Plat ajouté !</span>
-    </div>
-
-    <div id="floating-cart-bar" class="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:w-96 z-40 translate-y-28 opacity-0 pointer-events-none transition-all duration-300">
-        <button onclick="openCart()" class="w-full bg-brand-dark hover:bg-stone-900 text-white p-3.5 rounded-2xl shadow-2xl border border-orange-500/30 flex items-center justify-between gap-3 active:scale-[0.99] transition-all">
-            <div class="flex items-center gap-3">
-                <span id="floating-count" class="w-8 h-8 rounded-xl bg-brand-orange text-white font-extrabold text-sm flex items-center justify-center">0</span>
-                <div class="text-left">
-                    <span class="block text-xs text-stone-300 font-medium">Voir ma commande</span>
-                    <span id="floating-total" class="block text-sm font-extrabold text-white">0 FCFA</span>
-                </div>
-            </div>
-            <span class="bg-brand-whatsapp text-white text-xs font-extrabold px-3.5 py-2 rounded-xl">Commander →</span>
+    <!-- ==================== BARRE FLOTTANTE PANIER MOBILE ==================== -->
+    <div id="floating-cart-bar" class="fixed bottom-4 left-4 right-4 z-30 hidden">
+        <button type="button" onclick="openCartModal()" class="w-full max-w-lg mx-auto bg-amber-600 hover:bg-amber-500 text-white font-bold py-3.5 px-5 rounded-2xl shadow-2xl flex items-center justify-between">
+            <span class="flex items-center gap-2">
+                <span id="float-cart-count" class="bg-bijou-dark text-amber-400 text-xs font-extrabold px-2.5 py-0.5 rounded-full">0</span>
+                <span>Voir ma commande</span>
+            </span>
+            <span id="float-cart-total" class="font-extrabold">0 FCFA →</span>
         </button>
     </div>
 
-    <!-- ==================== LIGHTBOX MODAL (ZOOM PHOTO PLAT) ==================== -->
-    <div id="lightbox-modal" onclick="closeLightbox(event)" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4">
-        <div onclick="event.stopPropagation()" class="bg-white w-full max-w-2xl rounded-3xl overflow-hidden shadow-2xl border border-orange-200/40 animate-[fadeIn_0.2s_ease-out]">
-            <div class="relative aspect-[16/10] bg-orange-950">
-                <img id="lightbox-img" src="" alt="" class="w-full h-full object-cover">
-                <button onclick="closeLightbox()" aria-label="Fermer l'aperçu" class="absolute top-3.5 right-3.5 w-10 h-10 rounded-full bg-black/65 hover:bg-black text-white flex items-center justify-center transition-colors">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-                </button>
-                <div id="lightbox-price" class="absolute bottom-3.5 right-3.5 bg-brand-orange text-white font-extrabold text-base px-4 py-1.5 rounded-xl shadow-lg">
-                    1 500 FCFA
-                </div>
-            </div>
-            <div class="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+    <!-- ==================== MODALE ACCOMPAGNEMENT (ATTIÉKÉ / ALLOCO) ==================== -->
+    <div id="side-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl space-y-5">
+            <div class="flex items-center justify-between">
                 <div>
-                    <span id="lightbox-badge" class="text-xs font-extrabold uppercase tracking-wider text-brand-orange">Spécialité</span>
-                    <h3 id="lightbox-title" class="font-serif text-2xl font-extrabold text-brand-dark mt-0.5">Plat</h3>
-                    <p id="lightbox-desc" class="text-sm text-stone-600 mt-1 leading-relaxed"></p>
+                    <span class="text-[11px] font-bold uppercase text-amber-600">Personnalisation requise</span>
+                    <h3 id="side-dish-name" class="font-display font-extrabold text-xl text-stone-900">Poulet Mayo</h3>
                 </div>
-                <button id="lightbox-add-btn" class="shrink-0 bg-brand-orange hover:bg-brand-terracotta text-white font-bold py-3.5 px-6 rounded-2xl shadow-md shadow-orange-600/20 active:scale-95 transition-all text-sm">
-                    Commander ce plat
+                <button type="button" onclick="closeSideModal()" class="w-9 h-9 rounded-full bg-stone-100 text-stone-600 flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+                <button type="button" onclick="confirmSideChoice('Attiéké')" class="p-4 rounded-2xl border-2 border-stone-200 hover:border-amber-500 text-left transition-all">
+                    <div class="text-2xl mb-1">🍚</div>
+                    <div class="font-bold text-sm text-stone-900">Attiéké</div>
+                    <div class="text-xs text-stone-500">Semoule de manioc</div>
+                </button>
+                <button type="button" onclick="confirmSideChoice('Alloco')" class="p-4 rounded-2xl border-2 border-stone-200 hover:border-amber-500 text-left transition-all">
+                    <div class="text-2xl mb-1">🍌</div>
+                    <div class="font-bold text-sm text-stone-900">Alloco</div>
+                    <div class="text-xs text-stone-500">Banane plantain frite</div>
                 </button>
             </div>
         </div>
     </div>
 
-    <!-- ==================== MODAL: ACCOMPAGNEMENT OBLIGATOIRE (POULET MAYO / BRAISÉ) ==================== -->
-    <div id="option-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/60 backdrop-blur-xs p-0 sm:p-4">
-        <div class="bg-white w-full sm:max-w-md rounded-t-3xl sm:rounded-3xl p-6 shadow-2xl space-y-5 animate-[fadeIn_0.2s_ease-out]">
-            <div class="flex items-start justify-between gap-3">
+    <!-- ==================== MODALE PANIER & COMMANDE WHATSAPP ==================== -->
+    <div id="cart-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl my-auto space-y-5">
+            <div class="flex items-center justify-between border-b border-stone-100 pb-4">
                 <div>
-                    <span class="text-xs font-extrabold uppercase tracking-wider text-brand-orange">Personnalisation requise</span>
-                    <h3 id="option-modal-title" class="font-serif text-2xl font-extrabold text-brand-dark mt-0.5">Poulet Mayo</h3>
-                    <p id="option-modal-price" class="text-sm font-bold text-stone-600 mt-0.5">3 000 FCFA</p>
+                    <h3 class="font-display font-extrabold text-xl text-stone-900">🛒 Votre Commande</h3>
+                    <p class="text-xs text-stone-500">Restaurant BIJOU • Grand Gbapleu, Man</p>
                 </div>
-                <button onclick="closeOptionModal()" class="p-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-600">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                <button type="button" onclick="closeCartModal()" class="w-9 h-9 rounded-full bg-stone-100 text-stone-600 flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
                 </button>
             </div>
 
-            <div class="space-y-3">
-                <label class="block text-sm font-bold text-brand-dark">
-                    Accompagnement au choix <span class="text-brand-orange">*</span>
-                </label>
-                
-                <!-- Aperçu dynamique selon le choix Attiéké ou Alloco -->
-                <div class="relative aspect-[16/9] rounded-2xl overflow-hidden bg-stone-100 border border-orange-200/70">
-                    <img id="option-modal-preview" src="" alt="Aperçu du plat" class="w-full h-full object-cover transition-all duration-300">
-                    <span id="option-modal-preview-badge" class="absolute bottom-2.5 left-2.5 bg-black/70 backdrop-blur-xs text-white text-xs font-bold px-3 py-1 rounded-full">
-                        Sélectionnez Attiéké ou Alloco
-                    </span>
-                </div>
-
-                <div class="grid grid-cols-2 gap-3">
-                    <label class="cursor-pointer">
-                        <input type="radio" name="accompaniment" value="Attiéké" class="peer sr-only" onchange="enableOptionConfirm()">
-                        <div class="p-4 rounded-2xl border-2 border-stone-200 peer-checked:border-brand-orange peer-checked:bg-orange-50/70 transition-all text-center space-y-1">
-                            <span class="text-2xl block">🍚</span>
-                            <span class="font-extrabold text-brand-dark block">Attiéké</span>
-                            <span class="text-xs text-stone-500 block">Semoule de manioc</span>
-                        </div>
-                    </label>
-
-                    <label class="cursor-pointer">
-                        <input type="radio" name="accompaniment" value="Alloco" class="peer sr-only" onchange="enableOptionConfirm()">
-                        <div class="p-4 rounded-2xl border-2 border-stone-200 peer-checked:border-brand-orange peer-checked:bg-orange-50/70 transition-all text-center space-y-1">
-                            <span class="text-2xl block">🍌</span>
-                            <span class="font-extrabold text-brand-dark block">Alloco</span>
-                            <span class="text-xs text-stone-500 block">Banane plantain frite</span>
-                        </div>
-                    </label>
-                </div>
-                <div id="option-preview-box" class="hidden rounded-2xl overflow-hidden border border-orange-200 aspect-[16/9] bg-orange-950 relative">
-                    <img id="option-preview-img" src="" alt="Aperçu du plat" class="w-full h-full object-cover">
-                    <span id="option-preview-label" class="absolute bottom-2.5 left-2.5 bg-brand-dark/85 text-white text-xs font-bold px-3 py-1 rounded-lg"></span>
-                </div>
-                <p id="option-error" class="hidden text-xs font-semibold text-red-600">Veuillez sélectionner Attiéké ou Alloco avant d'ajouter.</p>
+            <div id="cart-items-container" class="space-y-2.5 max-h-52 overflow-y-auto">
+                <!-- Articles panier -->
             </div>
 
-            <button id="option-confirm-btn" onclick="confirmOptionAdd()" class="w-full py-3.5 px-5 rounded-2xl font-bold text-white bg-stone-300 cursor-not-allowed transition-all text-sm sm:text-base">
-                Choisissez un accompagnement
+            <div class="space-y-3 pt-2 border-t border-stone-100">
+                <div>
+                    <label class="block text-xs font-bold text-stone-700 mb-1">Votre nom *</label>
+                    <input type="text" id="cust-name" placeholder="Ex : Kouassi Jean" class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-amber-500">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-stone-700 mb-1">Zone de livraison à Man *</label>
+                    <select id="delivery-zone" onchange="renderCart()" class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-amber-500">
+                        <option value="500">📍 Grand Gbapleu & environs proches — 500 FCFA</option>
+                        <option value="700">🏙️ Centre-ville / Commerce / Libreville — 700 FCFA</option>
+                        <option value="1000">🛵 Quartiers éloignés (Camp, Dompleu, Sari...) — 1 000 FCFA</option>
+                        <option value="0">🍽️ Sur place / À emporter — 0 FCFA</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-stone-700 mb-1">Précision du lieu / Point de repère *</label>
+                    <input type="text" id="cust-address" placeholder="Ex : Près de la pharmacie, maison bleue" class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-amber-500">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-stone-700 mb-1">Moyen de paiement *</label>
+                    <select id="payment-method" class="w-full border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-amber-500">
+                        <option value="Espèces à la livraison">💵 Espèces à la livraison</option>
+                        <option value="Wave">📱 Wave</option>
+                        <option value="Orange Money">🟠 Orange Money</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="bg-amber-50 rounded-2xl p-4 space-y-1.5 text-sm">
+                <div class="flex justify-between text-stone-600">
+                    <span>Sous-total plats</span>
+                    <span id="cart-subtotal">0 FCFA</span>
+                </div>
+                <div class="flex justify-between text-stone-600">
+                    <span>Frais de livraison</span>
+                    <span id="cart-delivery-fee">500 FCFA</span>
+                </div>
+                <div class="flex justify-between font-extrabold text-base text-stone-900 pt-1.5 border-t border-amber-200">
+                    <span>Total à payer</span>
+                    <span id="cart-grand-total" class="text-amber-700">500 FCFA</span>
+                </div>
+            </div>
+
+            <button type="button" onclick="sendWhatsAppOrder()" class="w-full py-3.5 px-5 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-lg flex items-center justify-center gap-2 transition-colors">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>Commander sur WhatsApp</span>
             </button>
         </div>
     </div>
 
-    <!-- ==================== SLIDE-OVER CART & WHATSAPP CHECKOUT ==================== -->
-    <div id="cart-drawer" class="fixed inset-0 z-50 hidden justify-end bg-black/60 backdrop-blur-xs">
-        <div class="bg-brand-cream w-full max-w-lg h-full flex flex-col shadow-2xl overflow-hidden">
-            <!-- Drawer Header -->
-            <div class="bg-white px-5 py-4 border-b border-orange-200/70 flex items-center justify-between">
-                <div class="flex items-center gap-2.5">
-                    <div class="w-9 h-9 rounded-xl bg-orange-100 text-brand-orange flex items-center justify-center font-bold">🛒</div>
-                    <div>
-                        <h3 class="font-serif font-extrabold text-xl text-brand-dark">Votre Commande</h3>
-                        <p class="text-xs text-stone-500">Restaurant BIJOU • Grand Gbapleu</p>
-                    </div>
+    <!-- ==================== MODALE COMPTE GESTIONNAIRE (MENU DU JOUR) ==================== -->
+    <div id="manager-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl my-auto space-y-5">
+            <div class="flex items-center justify-between border-b border-stone-100 pb-4">
+                <div>
+                    <h3 class="font-display font-extrabold text-xl text-stone-900">🔐 Compte Gestionnaire — BIJOU</h3>
+                    <p class="text-xs text-stone-500">Gestion des plats disponibles du jour (Code par défaut : 2026)</p>
                 </div>
-                <button onclick="closeCart()" class="p-2.5 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                <button type="button" onclick="closeManagerModal()" class="w-9 h-9 rounded-full bg-stone-100 text-stone-600 flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
                 </button>
             </div>
 
-            <!-- Drawer Scrollable Body -->
-            <div class="flex-1 overflow-y-auto p-5 space-y-6">
-                <!-- Cart Items List -->
-                <div id="cart-items-container" class="space-y-3">
-                    <!-- Populated via JS -->
-                </div>
-
-                <!-- Checkout Form (visible when cart not empty) -->
-                <div id="checkout-form-section" class="hidden bg-white rounded-3xl p-5 border border-orange-200/80 space-y-4 shadow-xs">
-                    <h4 class="font-extrabold text-base text-brand-dark flex items-center gap-2">
-                        <span>📋</span> Informations de livraison
-                    </h4>
-
-                    <!-- Customer Name -->
-                    <div>
-                        <label for="cust-name" class="block text-xs font-bold text-stone-700 mb-1">Votre nom *</label>
-                        <input type="text" id="cust-name" placeholder="Ex: Koné Moussa" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:border-brand-orange focus:ring-2 focus:ring-orange-200 outline-none text-sm">
-                    </div>
-
-                    <!-- Mode: Livraison vs Sur place -->
-                    <div>
-                        <label class="block text-xs font-bold text-stone-700 mb-1.5">Mode de récupération *</label>
-                        <div class="grid grid-cols-2 gap-2.5">
-                            <label class="cursor-pointer">
-                                <input type="radio" name="order-mode" value="Livraison" checked onchange="toggleAddressField()" class="peer sr-only">
-                                <div class="py-2.5 px-3 rounded-xl border-2 border-stone-200 peer-checked:border-brand-orange peer-checked:bg-orange-50 text-center text-xs sm:text-sm font-bold text-brand-dark">
-                                    🛵 Livraison
-                                </div>
-                            </label>
-                            <label class="cursor-pointer">
-                                <input type="radio" name="order-mode" value="Sur place / À emporter" onchange="toggleAddressField()" class="peer sr-only">
-                                <div class="py-2.5 px-3 rounded-xl border-2 border-stone-200 peer-checked:border-brand-orange peer-checked:bg-orange-50 text-center text-xs sm:text-sm font-bold text-brand-dark">
-                                    🍽️ Sur place / Emporter
-                                </div>
-                            </label>
-                        </div>
-                    </div>
-
-                    <!-- Quartier / Repère & Zone de livraison (500F à 1000F) -->
-                    <div id="address-wrapper" class="space-y-3">
-                        <div>
-                            <label for="delivery-zone" class="block text-xs font-bold text-stone-700 mb-1">Zone de livraison (Frais selon distance) *</label>
-                            <select id="delivery-zone" onchange="updateCartUI()" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:border-brand-orange focus:ring-2 focus:ring-orange-200 outline-none text-sm bg-white font-semibold text-brand-dark">
-                                <option value="500" data-label="Grand Gbapleu & environs proches">📍 Grand Gbapleu & environs proches — 500 FCFA</option>
-                                <option value="700" data-label="Centre-ville / Commerce / Libreville / Air France">🏙️ Centre-ville / Commerce / Libreville — 700 FCFA</option>
-                                <option value="1000" data-label="Quartiers éloignés (Camp, Dompleu, Sari, Lycée...)">🛵 Quartiers éloignés (Camp, Dompleu, Sari...) — 1 000 FCFA</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label for="cust-address" class="block text-xs font-bold text-stone-700 mb-1">Précision du lieu / Point de repère *</label>
-                            <input type="text" id="cust-address" value="Grand Gbapleu, Man" placeholder="Ex: Près de la pharmacie, carrefour..." class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:border-brand-orange focus:ring-2 focus:ring-orange-200 outline-none text-sm">
-                        </div>
-                    </div>
-
-                    <!-- Payment Method -->
-                    <div>
-                        <label for="payment-method" class="block text-xs font-bold text-stone-700 mb-1">Moyen de paiement *</label>
-                        <select id="payment-method" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:border-brand-orange focus:ring-2 focus:ring-orange-200 outline-none text-sm bg-white font-semibold">
-                            <option value="Espèces à la livraison">💵 Espèces à la livraison</option>
-                            <option value="Wave">📱 Wave</option>
-                            <option value="Orange Money">🟠 Orange Money</option>
-                        </select>
-                    </div>
-
-                    <p id="checkout-error" class="hidden text-xs font-bold text-red-600 bg-red-50 p-2.5 rounded-xl border border-red-200">
-                        Veuillez renseigner votre nom et votre quartier.
-                    </p>
-                </div>
+            <div id="mgr-login-box" class="space-y-3">
+                <label class="block text-xs font-bold text-stone-700">Code PIN Gestionnaire</label>
+                <input type="password" id="mgr-pin-input" placeholder="Entrez le code PIN (2026)" class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm font-mono">
+                <p id="mgr-pin-error" class="hidden text-xs text-rose-600 font-semibold">Code PIN incorrect. Veuillez réessayer.</p>
+                <button type="button" onclick="unlockManagerMenu()" class="w-full py-3 rounded-xl bg-bijou-dark text-white font-bold text-sm">
+                    Déverrouiller le Menu du Jour
+                </button>
             </div>
 
-            <!-- Drawer Footer -->
-            <div id="cart-footer" class="hidden bg-white p-5 border-t border-orange-200/80 space-y-2.5">
-                <div class="space-y-1 text-xs sm:text-sm">
-                    <div class="flex items-center justify-between text-stone-600">
-                        <span>Sous-total plats</span>
-                        <span id="cart-dishes-subtotal" class="font-bold text-brand-dark">0 FCFA</span>
-                    </div>
-                    <div id="cart-delivery-row" class="flex items-center justify-between text-stone-600">
-                        <span id="cart-delivery-label">Frais de livraison (Grand Gbapleu)</span>
-                        <span id="cart-delivery-fee" class="font-bold text-brand-orange">+ 500 FCFA</span>
-                    </div>
+            <div id="mgr-controls-box" class="hidden space-y-4">
+                <div id="mgr-dishes-toggles" class="space-y-2 max-h-64 overflow-y-auto">
+                    <!-- Interrupteurs plats -->
                 </div>
-                <div class="flex items-center justify-between pt-2 border-t border-stone-100">
-                    <span class="text-sm font-bold text-brand-dark">Total à payer</span>
-                    <span id="cart-subtotal" class="font-serif text-2xl font-extrabold text-brand-dark">0 FCFA</span>
-                </div>
-
-                <button onclick="checkoutWhatsApp()" class="w-full bg-brand-whatsapp hover:bg-emerald-700 text-white font-extrabold py-3.5 px-5 rounded-2xl shadow-lg shadow-emerald-600/25 flex items-center justify-center gap-2.5 active:scale-[0.99] transition-all text-sm sm:text-base">
-                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-                    <span>Commander sur WhatsApp</span>
+                <button type="button" onclick="closeManagerModal()" class="w-full py-3 rounded-xl bg-emerald-600 text-white font-bold text-sm">
+                    ✅ Valider le Menu du Jour
                 </button>
             </div>
         </div>
     </div>
 
-    <!-- ==================== CLOUD SYNC MODULE (TEMPS RÉEL ENTRE GESTIONNAIRE ET CLIENTS) ==================== -->
-    <script type="module">
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-        import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+    <!-- ==================== MODALE GUIDE INSTALLATION PWA ==================== -->
+    <div id="install-guide-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+        <div class="bg-bijou-dark border border-amber-500/30 text-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between">
+                <h3 class="font-display font-extrabold text-xl text-amber-400">Installer BIJOU Restaurant</h3>
+                <button type="button" onclick="closeInstallGuideModal()" class="w-9 h-9 rounded-full bg-white/10 text-white flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="bg-black/40 border border-white/10 rounded-2xl p-4 text-xs text-stone-300 space-y-2">
+                <div>• <strong>Sur Android (Chrome) :</strong> Appuyez sur les 3 points <strong class="text-white">⋮</strong> en haut à droite puis sur <strong class="text-amber-400">« Installer l'application »</strong>.</div>
+                <div>• <strong>Sur iPhone (Safari) :</strong> Appuyez sur <strong class="text-white">Partager</strong> en bas puis sur <strong class="text-amber-400">« Sur l'écran d'accueil »</strong>.</div>
+            </div>
+            <button type="button" onclick="handleBijouApkDownload()" class="w-full py-3.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm flex items-center justify-center gap-2">
+                <i class="fa-brands fa-android"></i>
+                <span>Télécharger directement le fichier .APK</span>
+            </button>
+        </div>
+    </div>
 
-        async function initCloudMenuSync() {
-            try {
-                if (typeof __firebase_config === 'undefined' || !__firebase_config) return;
-                const firebaseConfig = JSON.parse(__firebase_config);
-                const appId = typeof __app_id !== 'undefined' ? __app_id : 'bijou-restaurant-man';
-                const app = initializeApp(firebaseConfig);
-                const auth = getAuth(app);
-                const db = getFirestore(app);
+    <!-- ==================== NOTIFICATION TOAST ==================== -->
+    <div id="bijou-toast" class="fixed top-24 right-4 z-50 hidden bg-bijou-dark border border-amber-500/50 text-white px-4 py-3 rounded-2xl shadow-xl text-xs font-bold">
+        Plat ajouté !
+    </div>
 
-                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
-                    await signInWithCustomToken(auth, __initial_auth_token);
-                } else {
-                    await signInAnonymously(auth);
-                }
-
-                const user = auth.currentUser;
-                if (!user) return;
-
-                const menuDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'menu_settings', 'daily_menu');
-
-                // Écoute en temps réel des changements effectués par le gestionnaire
-                onSnapshot(menuDocRef, (snap) => {
-                    if (snap.exists()) {
-                        const data = snap.data();
-                        if (data && data.availability && typeof window.__applyCloudAvailability === 'function') {
-                            window.__applyCloudAvailability(data.availability);
-                        }
-                        if (data && data.managerPin) {
-                            window.__cloudManagerPin = String(data.managerPin);
-                        }
-                    }
-                }, (err) => {
-                    console.warn('Synchronisation temps réel en pause :', err);
-                });
-
-                // Expose la sauvegarde cloud au gestionnaire
-                window.__pushCloudMenuState = async function(availabilityMap, pinCode) {
-                    if (!auth.currentUser) return;
-                    try {
-                        await setDoc(menuDocRef, {
-                            availability: availabilityMap,
-                            managerPin: pinCode,
-                            updatedAt: Date.now()
-                        }, { merge: true });
-                    } catch (e) {
-                        console.warn('Erreur sauvegarde cloud :', e);
-                    }
-                };
-            } catch (err) {
-                console.warn('Mode hors-ligne actif :', err);
-            }
-        }
-
-        initCloudMenuSync();
-    </script>
-
-    <!-- ==================== JAVASCRIPT APPLICATION LOGIC ==================== -->
     <script>
-        // Menu Database : utilise tes fichiers exacts sur GitHub/Vercel avec secours HD automatique dans Preview
-        const MENU_ITEMS = [
-            {
-                id: 'tchep-poulet',
-                name: 'Tchêp au poulet',
-                price: 2000,
-                category: 'local',
-                badge: 'Populaire',
-                image: 'TCHEP.jpg',
-                previewImage: 'image_generation_content/10875921978092582584',
-                description: "Riz rouge parfumé cuisiné façon thiéboudienne, accompagné d'une cuisse de poulet dorée et de légumes fondants.",
-                emoji: '🍛',
-                requiresOption: false
-            },
-            {
-                id: 'tchep-poisson',
-                name: 'Tchêp au poisson',
-                price: 1500,
-                category: 'local',
-                badge: 'Authentique',
-                image: 'TCHEP AU POISSON.jpg',
-                previewImage: 'image_generation_content/10875921978092582584',
-                description: "Riz rouge sénégalais parfumé cuisiné au poisson frais, accompagné de carottes, gombo, aubergine et piment doux.",
-                emoji: '🍛',
-                requiresOption: false
-            },
-            {
-                id: 'foutou',
-                name: 'Foutou',
-                price: 1500,
-                category: 'local',
-                badge: 'Tradition',
-                image: 'FOUTOU 1.jpg',
-                previewImage: 'image_generation_content/5450848396299673378',
-                description: 'Foutou banane traditionnel servi chaud avec sa sauce graine onctueuse, viande et poisson.',
-                emoji: '🍲',
-                requiresOption: false
-            },
-            {
-                id: 'fonio',
-                name: 'Fonio',
-                price: 1500,
-                category: 'local',
-                badge: 'Spécialité',
-                image: 'FONIO 3.jpg',
-                previewImage: 'image_generation_content/177986951546952752',
-                description: 'Céréale traditionnelle légère et savoureuse accompagnée de légumes sautés et sauce parfumée.',
-                emoji: '🌾',
-                requiresOption: false
-            },
-            {
-                id: 'poisson-braise',
-                name: 'Poisson braisé',
-                price: 1500,
-                category: 'poissons',
-                badge: 'Frais du jour',
-                image: "POISSON BRAISE A L'ALLOCO 1.jpg",
-                previewImage: 'image_generation_content/8989255041935599796',
-                description: 'Poisson frais assaisonné et braisé au feu de bois, servi avec oignons, tomates et piment frais.',
-                emoji: '🐟',
-                requiresOption: false
-            },
-            {
-                id: 'soupe-poisson',
-                name: 'Soupe de poisson',
-                price: 1500,
-                category: 'poissons',
-                badge: 'Chaud & Épicé',
-                image: 'SOUPE DE POISSON 2.jpg',
-                previewImage: 'image_generation_content/2527399090242412465',
-                description: 'Bouillon chaud et relevé aux morceaux de poisson frais, épices locales et aromates.',
-                emoji: '🥣',
-                requiresOption: false
-            },
-            {
-                id: 'poulet-mayo',
-                name: 'Poulet Mayo',
-                price: 3000,
-                category: 'grillades',
-                badge: 'Best-Seller',
-                image: "POULET MAYO A L'ATTIEKE 2.jpg",
-                optionImages: {
-                    'Attiéké': "POULET MAYO A L'ATTIEKE 2.jpg",
-                    'Alloco': "POULET MAYO A L'ALLOCO.jpg"
-                },
-                previewImage: 'image_generation_content/7230177250069221190',
-                description: "Poulet braisé découpé et nappé d'une sauce mayonnaise onctueuse aux oignons, tomates et épices.",
-                emoji: '🍗',
-                requiresOption: true
-            },
-            {
-                id: 'poulet-braise',
-                name: 'Poulet braisé',
-                price: 3000,
-                category: 'grillades',
-                badge: 'Au feu de bois',
-                image: "POULET BRAISE A L'ATTIEKE 3.jpg",
-                optionImages: {
-                    'Attiéké': "POULET BRAISE A L'ATTIEKE 3.jpg",
-                    'Alloco': "POULET BRAISE A L'ALLOCO 1.jpg"
-                },
-                previewImage: 'image_generation_content/13879080945865796074',
-                description: 'Poulet fermier mariné aux épices et grillé à la braise, peau croustillante et chair tendre.',
-                emoji: '🔥',
-                requiresOption: true
-            },
-            {
-                id: 'bon-placali',
-                name: 'Bon Placali',
-                price: 1500,
-                category: 'local',
-                badge: 'Incontournable',
-                image: 'PLACALI 5.jpg',
-                previewImage: 'watermarked_img_16236275503938484953.jpg',
-                description: 'Pâte de manioc fermentée fondante servie avec sauce graine ou sauce gombo bien garnie (crabe, viande, poisson fumé).',
-                emoji: '🥘',
-                requiresOption: false
-            }
+        // --- 1. DONNÉES DU MENU BIJOU ---
+        const STORAGE_DISHES_KEY = 'bijou_restaurant_dishes_v1';
+        const STORAGE_PIN_KEY = 'bijou_restaurant_pin_v1';
+
+        const defaultDishes = [
+            { id: 'tchep-poulet', name: 'Tchêp au poulet', category: 'local', price: 2000, badge: '🍛 Populaire', desc: "Riz rouge parfumé cuisiné façon thiéboudienne, accompagné d'une cuisse de poulet dorée et de légumes fondants.", img: 'tchep-poulet.jpg', fallback: 'https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=80', available: true, needsSide: false },
+            { id: 'tchep-poisson', name: 'Tchêp au poisson', category: 'local', price: 1500, badge: '🍛 Authentique', desc: "Riz rouge parfumé cuisiné au poisson frais, accompagné de carottes, gombo, aubergine et piment doux.", img: 'tchep-poisson.jpg', fallback: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=80', available: true, needsSide: false },
+            { id: 'foutou', name: 'Foutou', category: 'local', price: 1500, badge: '🍲 Tradition', desc: "Foutou banane traditionnel servi chaud avec sa sauce graine onctueuse, viande et poisson.", img: 'foutou.jpg', fallback: 'https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80', available: true, needsSide: false },
+            { id: 'fonio', name: 'Fonio', category: 'local', price: 1500, badge: '🌾 Spécialité', desc: "Céréale traditionnelle légère et savoureuse accompagnée de légumes sautés et sauce parfumée.", img: 'fonio.jpg', fallback: 'https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=700&q=80', available: true, needsSide: false },
+            { id: 'poisson-braise', name: 'Poisson braisé', category: 'fish', price: 1500, badge: '🐟 Frais du jour', desc: "Poisson frais assaisonné et braisé au feu de bois, servi avec oignons, tomates et piment frais.", img: 'poisson-braise.jpg', fallback: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=700&q=80', available: true, needsSide: false },
+            { id: 'soupe-poisson', name: 'Soupe de poisson', category: 'fish', price: 1500, badge: '🥣 Chaud & Épicé', desc: "Bouillon chaud et relevé aux morceaux de poisson frais, épices locales et aromates.", img: 'soupe-poisson.jpg', fallback: 'https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80', available: true, needsSide: false },
+            { id: 'poulet-mayo', name: 'Poulet Mayo', category: 'grill', price: 3000, badge: '🍗 Best-Seller', desc: "Poulet braisé découpé et nappé d'une sauce mayonnaise onctueuse aux oignons, tomates et épices (Attiéké ou Alloco au choix).", img: 'poulet-mayo.jpg', fallback: 'https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=700&q=80', available: true, needsSide: true },
+            { id: 'poulet-braise', name: 'Poulet braisé', category: 'grill', price: 3000, badge: '🔥 Au feu de bois', desc: "Poulet fermier mariné aux épices et grillé à la braise, peau croustillante et chair tendre (Attiéké ou Alloco au choix).", img: 'poulet-braise.jpg', fallback: 'https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=700&q=80', available: true, needsSide: true },
+            { id: 'bon-placali', name: 'Bon Placali', category: 'local', price: 1500, badge: '🥘 Incontournable', desc: "Pâte de manioc fermentée fondante servie avec sauce graine ou sauce gombo bien garnie (crabe, viande, poisson fumé).", img: 'placali.jpg', fallback: 'https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=700&q=80', available: true, needsSide: false }
         ];
 
-        // State
+        let dishes = JSON.parse(localStorage.getItem(STORAGE_DISHES_KEY) || 'null') || defaultDishes;
+        let currentCategory = 'all';
         let cart = [];
-        let currentFilter = 'all';
-        let pendingOptionItem = null;
-        let isManagerUnlocked = false;
+        let pendingSideDish = null;
 
-        // Gestion de la disponibilité des plats du jour (sauvegardée dans localStorage)
-        const STORAGE_AVAILABILITY_KEY = 'bijou_dish_availability_v1';
-        const STORAGE_PIN_KEY = 'bijou_manager_pin_v1';
-
-        function loadAvailabilityMap() {
-            try {
-                const saved = localStorage.getItem(STORAGE_AVAILABILITY_KEY);
-                if (saved) return JSON.parse(saved);
-            } catch (e) {}
-            const defaultMap = {};
-            MENU_ITEMS.forEach(item => { defaultMap[item.id] = true; });
-            return defaultMap;
-        }
-
-        let dishAvailability = loadAvailabilityMap();
-
-        function isDishAvailable(itemId) {
-            return dishAvailability[itemId] !== false;
-        }
-
-        function saveAvailabilityMap() {
-            try {
-                localStorage.setItem(STORAGE_AVAILABILITY_KEY, JSON.stringify(dishAvailability));
-            } catch (e) {}
-            if (typeof window.__pushCloudMenuState === 'function') {
-                window.__pushCloudMenuState(dishAvailability, getManagerPin());
-            }
-        }
-
-        window.__applyCloudAvailability = function(cloudMap) {
-            if (!cloudMap) return;
-            dishAvailability = { ...dishAvailability, ...cloudMap };
-            try {
-                localStorage.setItem(STORAGE_AVAILABILITY_KEY, JSON.stringify(dishAvailability));
-            } catch (e) {}
-            renderMenu();
-            if (isManagerUnlocked) {
-                renderManagerDishList();
-            }
-        };
-
-        // Format currency in FCFA
-        function formatFCFA(amount) {
-            return amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' FCFA';
-        }
-
-        // Render Menu Cards
         function renderMenu() {
             const grid = document.getElementById('menu-grid');
-            const filtered = currentFilter === 'all' 
-                ? MENU_ITEMS 
-                : MENU_ITEMS.filter(item => item.category === currentFilter);
+            const filtered = currentCategory === 'all' ? dishes : dishes.filter(d => d.category === currentCategory);
 
-            grid.innerHTML = filtered.map(item => {
-                const primaryUrl = resolveImgUrl(item.image);
-                const safePreview = (item.previewImage || '').replace(/'/g, "\\'");
-                const safeName = item.name.replace(/'/g, "\\'");
-                const available = isDishAvailable(item.id);
-                return `
-                <article class="bg-white rounded-3xl overflow-hidden border ${available ? 'border-orange-200/70 hover:shadow-xl hover:-translate-y-1' : 'border-red-200/90 opacity-90'} shadow-sm transition-all duration-300 flex flex-col justify-between group">
-                    <div>
-                        <!-- Photo du plat avec zoom au clic -->
-                        <div onclick="openLightbox('${item.id}')" class="relative aspect-[16/10] bg-orange-950 overflow-hidden cursor-zoom-in">
-                            <img 
-                                src="${primaryUrl}" 
-                                alt="${item.name} - Restaurant BIJOU Grand Gbapleu" 
-                                loading="lazy"
-                                onerror="handleImgError(this, '${safePreview}', '${safeName}')"
-                                class="w-full h-full object-cover ${available ? 'group-hover:scale-105' : 'grayscale-[55%]'} transition-transform duration-500"
-                            />
-                            <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none"></div>
-                            
-                            ${available ? `
-                                <div class="absolute top-3 left-3 bg-white/95 backdrop-blur-xs text-brand-dark text-xs font-extrabold px-3 py-1 rounded-full shadow-xs">
-                                    ${item.emoji} ${item.badge}
-                                </div>
-                            ` : `
-                                <div class="absolute top-3 left-3 bg-red-600 text-white text-xs font-extrabold px-3 py-1 rounded-full shadow-md flex items-center gap-1">
-                                    <span>⛔</span>
-                                    <span>Indisponible aujourd'hui</span>
-                                </div>
-                            `}
-
-                            <div class="absolute top-3 right-3 w-8 h-8 rounded-full bg-black/45 text-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity" title="Agrandir la photo">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zm0-11v6m-3-3h6"/></svg>
-                            </div>
-
-                            <div class="absolute bottom-3 right-3 bg-brand-dark/90 backdrop-blur-xs text-white text-sm font-extrabold px-3.5 py-1.5 rounded-xl shadow">
-                                ${formatFCFA(item.price)}
-                            </div>
-                        </div>
-
-                        <!-- Content -->
-                        <div class="p-5 pb-3">
-                            <div class="flex items-center justify-between gap-2">
-                                <h3 class="font-serif text-xl font-extrabold text-brand-dark">${item.name}</h3>
-                                ${!available ? `<span class="text-[11px] font-extrabold text-red-600 bg-red-50 border border-red-200 px-2 py-0.5 rounded-md shrink-0">Épuisé</span>` : ''}
-                            </div>
-                            <p class="text-stone-600 text-sm mt-1.5 leading-relaxed">${item.description}</p>
-                            
-                            ${item.requiresOption ? `
-                                <div class="mt-3 inline-flex items-center gap-1.5 bg-orange-50 border border-orange-200 text-brand-terracotta text-xs font-bold px-2.5 py-1 rounded-lg">
-                                    <span>✨</span>
-                                    <span>Accompagnement au choix : Attiéké ou Alloco</span>
-                                </div>
-                            ` : ''}
-                        </div>
+            grid.innerHTML = filtered.map(dish => `
+                <div class="bg-white rounded-3xl border border-stone-200/80 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col ${!dish.available ? 'opacity-60' : ''}">
+                    <div class="relative h-52 bg-stone-900">
+                        <img src="${dish.img}" onerror="this.src='${dish.fallback}'" alt="${dish.name}" class="w-full h-full object-cover">
+                        <span class="absolute top-3 left-3 bg-bijou-dark/90 text-amber-300 text-xs font-bold px-3 py-1 rounded-full">${dish.badge}</span>
+                        <span class="absolute bottom-3 right-3 bg-amber-600 text-white text-xs font-extrabold px-3 py-1.5 rounded-xl shadow">${dish.price.toLocaleString('fr-FR')} FCFA</span>
                     </div>
-
-                    <!-- Action Button -->
-                    <div class="p-5 pt-2">
-                        ${available ? `
-                            <button onclick="handleAddClick('${item.id}')" class="w-full bg-brand-orange hover:bg-brand-terracotta text-white font-bold py-3 px-4 rounded-2xl shadow-sm shadow-orange-600/15 flex items-center justify-center gap-2 active:scale-95 transition-all text-sm">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
-                                </svg>
-                                <span>${item.requiresOption ? 'Choisir & Ajouter' : 'Ajouter au panier'}</span>
-                            </button>
-                        ` : `
-                            <button onclick="handleAddClick('${item.id}')" class="w-full bg-stone-200 hover:bg-red-100 text-stone-700 hover:text-red-700 border border-stone-300 hover:border-red-300 font-bold py-3 px-4 rounded-2xl flex items-center justify-center gap-2 active:scale-95 transition-all text-sm">
-                                <span>⛔ Indisponible aujourd'hui</span>
-                            </button>
-                        `}
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="font-display font-bold text-xl text-stone-900">${dish.name}</h3>
+                            <p class="text-xs text-stone-600 mt-2 leading-relaxed">${dish.desc}</p>
+                        </div>
+                        ${dish.available
+                            ? `<button type="button" onclick="${dish.needsSide ? `openSideChoiceModal('${dish.name}', ${dish.price})` : `addToCart('${dish.name}', ${dish.price})`}" class="w-full py-3 px-4 rounded-xl bg-bijou-dark hover:bg-amber-600 text-white font-bold text-xs transition-colors">
+                                ${dish.needsSide ? 'Choisir & Ajouter' : 'Ajouter au panier'}
+                               </button>`
+                            : `<div class="w-full py-3 px-4 rounded-xl bg-stone-200 text-stone-500 font-bold text-xs text-center">Épuisé aujourd'hui</div>`
+                        }
                     </div>
-                </article>
-            `;
-            }).join('');
+                </div>
+            `).join('');
         }
 
-        // Lightbox Preview Controls
-        function openLightbox(itemId) {
-            const item = MENU_ITEMS.find(i => i.id === itemId);
-            if (!item) return;
-
-            const imgEl = document.getElementById('lightbox-img');
-            delete imgEl.dataset.triedPreview;
-            imgEl.onerror = function() {
-                handleImgError(this, item.previewImage, item.name);
-            };
-            imgEl.src = resolveImgUrl(item.image);
-            imgEl.alt = item.name;
-
-            const available = isDishAvailable(item.id);
-            document.getElementById('lightbox-badge').textContent = available ? `${item.emoji} ${item.badge}` : '⛔ Indisponible aujourd’hui';
-            document.getElementById('lightbox-title').textContent = item.name;
-            document.getElementById('lightbox-desc').textContent = item.description;
-            document.getElementById('lightbox-price').textContent = formatFCFA(item.price);
-
-            const addBtn = document.getElementById('lightbox-add-btn');
-            addBtn.textContent = available ? (item.requiresOption ? 'Choisir & Ajouter' : 'Commander ce plat') : '⛔ Indisponible aujourd’hui';
-            addBtn.onclick = function() {
-                closeLightbox();
-                handleAddClick(item.id);
-            };
-
-            const modal = document.getElementById('lightbox-modal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
-        function closeLightbox(event) {
-            if (event && event.target !== event.currentTarget) return;
-            const modal = document.getElementById('lightbox-modal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        // Category Filter
-        function filterMenu(category) {
-            currentFilter = category;
-            document.querySelectorAll('.filter-btn').forEach(btn => {
-                if (btn.dataset.filter === category) {
-                    btn.className = 'filter-btn active whitespace-nowrap px-4 py-2.5 rounded-2xl text-sm font-bold bg-brand-orange text-white shadow-sm transition-all';
+        function filterMenu(cat) {
+            currentCategory = cat;
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                if (btn.dataset.cat === cat) {
+                    btn.className = 'cat-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-bijou-dark text-white shadow';
                 } else {
-                    btn.className = 'filter-btn whitespace-nowrap px-4 py-2.5 rounded-2xl text-sm font-bold bg-white text-stone-700 border border-orange-200/80 hover:border-brand-orange transition-all';
+                    btn.className = 'cat-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-white text-stone-700 border border-stone-200 hover:border-amber-500';
                 }
             });
             renderMenu();
         }
 
-        // Handle Add Button Click (Envoie une notification au client uniquement s'il tente de commander un plat indisponible)
-        function handleAddClick(itemId) {
-            const item = MENU_ITEMS.find(i => i.id === itemId);
-            if (!item) return;
-
-            if (!isDishAvailable(item.id)) {
-                showUnavailableNotification(item);
-                return;
-            }
-
-            if (item.requiresOption) {
-                openOptionModal(item);
-            } else {
-                addToCart(item, null);
-            }
-        }
-
-        function showUnavailableNotification(item) {
-            document.getElementById('unavailable-dish-title').textContent = `${item.name} est indisponible`;
-            document.getElementById('unavailable-dish-msg').innerHTML = `Désolé ! Le plat <strong>${item.name}</strong> n'est pas disponible dans le menu du jour chez <strong>BIJOU</strong>. Veuillez choisir un autre plat disponible sur la carte.`;
-            const modal = document.getElementById('unavailable-modal');
+        // --- 2. PANIER & WHATSAPP ---
+        function openSideChoiceModal(name, price) {
+            pendingSideDish = { name, price };
+            document.getElementById('side-dish-name').textContent = name;
+            const modal = document.getElementById('side-modal');
             modal.classList.remove('hidden');
             modal.classList.add('flex');
         }
 
-        function closeUnavailableModal() {
-            const modal = document.getElementById('unavailable-modal');
+        function closeSideModal() {
+            const modal = document.getElementById('side-modal');
             modal.classList.add('hidden');
             modal.classList.remove('flex');
         }
 
-        // ==================== COMPTE GESTIONNAIRE LOGIC ====================
-        function getManagerPin() {
-            if (window.__cloudManagerPin) return window.__cloudManagerPin;
-            try {
-                return localStorage.getItem(STORAGE_PIN_KEY) || '2026';
-            } catch (e) {
-                return '2026';
+        function confirmSideChoice(side) {
+            if (pendingSideDish) {
+                addToCart(`${pendingSideDish.name} (${side})`, pendingSideDish.price);
+                pendingSideDish = null;
+            }
+            closeSideModal();
+        }
+
+        function addToCart(label, price) {
+            const existing = cart.find(i => i.label === label);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ label, price, qty: 1 });
+            }
+            updateCartBadges();
+            showBijouToast(`✅ ${label} ajouté à votre commande !`);
+        }
+
+        function updateCartBadges() {
+            const totalQty = cart.reduce((s, i) => s + i.qty, 0);
+            const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+
+            document.getElementById('nav-cart-count').textContent = totalQty;
+            document.getElementById('float-cart-count').textContent = totalQty;
+            document.getElementById('float-cart-total').textContent = subtotal.toLocaleString('fr-FR') + ' FCFA →';
+
+            const floatBar = document.getElementById('floating-cart-bar');
+            if (totalQty > 0) {
+                floatBar.classList.remove('hidden');
+            } else {
+                floatBar.classList.add('hidden');
             }
         }
 
+        function openCartModal() {
+            renderCart();
+            const modal = document.getElementById('cart-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeCartModal() {
+            const modal = document.getElementById('cart-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function changeQty(idx, delta) {
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) cart.splice(idx, 1);
+            updateCartBadges();
+            renderCart();
+        }
+
+        function renderCart() {
+            const container = document.getElementById('cart-items-container');
+            const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+            const fee = parseInt(document.getElementById('delivery-zone').value, 10) || 0;
+            const total = subtotal + fee;
+
+            if (cart.length === 0) {
+                container.innerHTML = `<div class="text-center py-6 text-xs text-stone-500">Votre panier est vide. Choisissez un plat sur la carte !</div>`;
+            } else {
+                container.innerHTML = cart.map((item, idx) => `
+                    <div class="flex items-center justify-between bg-stone-50 p-3 rounded-xl border border-stone-200/70 text-xs">
+                        <div>
+                            <div class="font-bold text-stone-900">${item.label}</div>
+                            <div class="text-stone-500">${(item.price * item.qty).toLocaleString('fr-FR')} FCFA</div>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="changeQty(${idx}, -1)" class="w-7 h-7 rounded-lg bg-stone-200 font-bold">-</button>
+                            <span class="font-bold">${item.qty}</span>
+                            <button type="button" onclick="changeQty(${idx}, 1)" class="w-7 h-7 rounded-lg bg-amber-600 text-white font-bold">+</button>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            document.getElementById('cart-subtotal').textContent = subtotal.toLocaleString('fr-FR') + ' FCFA';
+            document.getElementById('cart-delivery-fee').textContent = fee.toLocaleString('fr-FR') + ' FCFA';
+            document.getElementById('cart-grand-total').textContent = total.toLocaleString('fr-FR') + ' FCFA';
+        }
+
+        function sendWhatsAppOrder() {
+            if (cart.length === 0) {
+                showBijouToast("Ajoutez d'abord un plat à votre panier.");
+                return;
+            }
+            const name = (document.getElementById('cust-name').value || '').trim();
+            const address = (document.getElementById('cust-address').value || '').trim();
+            if (!name || !address) {
+                showBijouToast("Veuillez renseigner votre nom et votre quartier à Man.");
+                return;
+            }
+
+            const zoneSelect = document.getElementById('delivery-zone');
+            const zoneLabel = zoneSelect.options[zoneSelect.selectedIndex].textContent;
+            const fee = parseInt(zoneSelect.value, 10) || 0;
+            const payment = document.getElementById('payment-method').value;
+            const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+            const total = subtotal + fee;
+
+            const itemsLines = cart.map(i => `• ${i.qty}x ${i.label} = ${(i.price * i.qty).toLocaleString('fr-FR')} FCFA`).join('%0A');
+            const message = `*NOUVELLE COMMANDE — BIJOU RESTAURANT*%0A%0A*Client :* ${encodeURIComponent(name)}%0A*Zone :* ${encodeURIComponent(zoneLabel)}%0A*Repère :* ${encodeURIComponent(address)}%0A*Paiement :* ${encodeURIComponent(payment)}%0A%0A*Détails :*%0A${itemsLines}%0A%0A*Total à payer :* ${total.toLocaleString('fr-FR')} FCFA`;
+
+            window.open(`https://wa.me/2250714813043?text=${message}`, '_blank');
+        }
+
+        // --- 3. GESTIONNAIRE MENU DU JOUR ---
         function openManagerModal() {
             const modal = document.getElementById('manager-modal');
             modal.classList.remove('hidden');
             modal.classList.add('flex');
-            document.getElementById('manager-pin-error').classList.add('hidden');
-
-            if (isManagerUnlocked) {
-                document.getElementById('manager-login-view').classList.add('hidden');
-                const dash = document.getElementById('manager-dashboard-view');
-                dash.classList.remove('hidden');
-                dash.classList.add('flex');
-                renderManagerDishList();
-            } else {
-                document.getElementById('manager-login-view').classList.remove('hidden');
-                const dash = document.getElementById('manager-dashboard-view');
-                dash.classList.add('hidden');
-                dash.classList.remove('flex');
-                const pinInput = document.getElementById('manager-pin-input');
-                pinInput.value = '';
-                setTimeout(() => pinInput.focus(), 100);
-            }
         }
 
         function closeManagerModal() {
@@ -1151,478 +635,107 @@
             modal.classList.remove('flex');
         }
 
-        function verifyManagerPin() {
-            const entered = document.getElementById('manager-pin-input').value.trim();
-            const errEl = document.getElementById('manager-pin-error');
-            if (entered === getManagerPin()) {
-                isManagerUnlocked = true;
-                errEl.classList.add('hidden');
-                openManagerModal();
-            } else {
-                errEl.classList.remove('hidden');
-            }
-        }
-
-        function logoutManager() {
-            isManagerUnlocked = false;
-            openManagerModal();
-        }
-
-        function updateManagerPin() {
-            const newPin = document.getElementById('new-manager-pin').value.trim();
-            if (newPin.length < 4) {
-                showToast('⚠️ Le code PIN doit contenir au moins 4 chiffres.');
+        function unlockManagerMenu() {
+            const savedPin = localStorage.getItem(STORAGE_PIN_KEY) || '2026';
+            const entered = document.getElementById('mgr-pin-input').value.trim();
+            if (entered !== savedPin) {
+                document.getElementById('mgr-pin-error').classList.remove('hidden');
                 return;
             }
-            window.__cloudManagerPin = newPin;
+            document.getElementById('mgr-pin-error').classList.add('hidden');
+            document.getElementById('mgr-login-box').classList.add('hidden');
+            document.getElementById('mgr-controls-box').classList.remove('hidden');
+            renderManagerToggles();
+        }
+
+        function renderManagerToggles() {
+            const container = document.getElementById('mgr-dishes-toggles');
+            container.innerHTML = dishes.map((d, idx) => `
+                <div class="flex items-center justify-between p-3 rounded-xl bg-stone-50 border border-stone-200 text-xs">
+                    <span class="font-bold text-stone-900">${d.name} (${d.price} F)</span>
+                    <button type="button" onclick="toggleDishAvailability(${idx})" class="px-3 py-1.5 rounded-lg font-bold ${d.available ? 'bg-emerald-600 text-white' : 'bg-rose-100 text-rose-700'}">
+                        ${d.available ? 'Disponible' : 'Épuisé'}
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        function toggleDishAvailability(idx) {
+            dishes[idx].available = !dishes[idx].available;
+            localStorage.setItem(STORAGE_DISHES_KEY, JSON.stringify(dishes));
+            renderManagerToggles();
+            renderMenu();
+        }
+
+        // --- 4. APPLICATION INSTALLABLE (PWA) & APK BIJOU RESTAURANT ---
+        let deferredBijouPrompt = null;
+        // Lien direct vers votre futur fichier bijou-restaurant.apk sur GitHub
+        const BIJOU_APK_DOWNLOAD_URL = "https://github.com/soroboss0/bijou-restaurant/raw/main/bijou-restaurant.apk";
+
+        function setupBijouPwa() {
+            const svgIcon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#140C08"/><circle cx="256" cy="256" r="185" fill="#D97706"/><path d="M150 320h212l-22-135-84 60-84-60-22 135zm20 35h172v25H170v-25z" fill="#FFFFFF"/></svg>`;
+            const iconUrl = 'data:image/svg+xml;base64,' + btoa(svgIcon);
+
+            const appleLink = document.getElementById('bijou-apple-icon');
+            if (appleLink) appleLink.href = iconUrl;
+
+            const manifest = {
+                name: "BIJOU — Restaurant & Livraison à Man",
+                short_name: "BIJOU Resto",
+                description: "Commandez vos repas chauds chez BIJOU Restaurant à Grand Gbapleu, Man.",
+                start_url: window.location.href,
+                display: "standalone",
+                background_color: "#140C08",
+                theme_color: "#D97706",
+                icons: [{ src: iconUrl, sizes: "512x512", type: "image/svg+xml", purpose: "any maskable" }]
+            };
+
             try {
-                localStorage.setItem(STORAGE_PIN_KEY, newPin);
-                document.getElementById('new-manager-pin').value = '';
-                showToast('🔐 Nouveau code PIN gestionnaire enregistré !');
+                const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+                document.getElementById('bijou-manifest-link').href = URL.createObjectURL(blob);
             } catch (e) {}
-            if (typeof window.__pushCloudMenuState === 'function') {
-                window.__pushCloudMenuState(dishAvailability, newPin);
-            }
-        }
 
-        function renderManagerDishList() {
-            const listEl = document.getElementById('manager-dishes-list');
-            const countEl = document.getElementById('manager-available-count');
-            if (!listEl) return;
-
-            const availableCount = MENU_ITEMS.filter(item => isDishAvailable(item.id)).length;
-            if (countEl) {
-                countEl.textContent = `${availableCount} / ${MENU_ITEMS.length} plats disponibles`;
-            }
-
-            listEl.innerHTML = MENU_ITEMS.map(item => {
-                const checked = isDishAvailable(item.id);
-                const safePreview = (item.previewImage || '').replace(/'/g, "\\'");
-                const safeName = item.name.replace(/'/g, "\\'");
-                return `
-                    <label class="flex items-center justify-between gap-3 p-3 rounded-2xl border-2 cursor-pointer transition-all ${checked ? 'bg-white border-emerald-200 hover:border-emerald-400' : 'bg-red-50/60 border-red-200 hover:border-red-300'}">
-                        <div class="flex items-center gap-3 min-w-0">
-                            <img 
-                                src="${resolveImgUrl(item.image)}" 
-                                alt="${item.name}"
-                                onerror="handleImgError(this, '${safePreview}', '${safeName}')"
-                                class="w-12 h-12 rounded-xl object-cover shrink-0 ${checked ? '' : 'grayscale'}"
-                            />
-                            <div class="min-w-0">
-                                <p class="font-bold text-sm text-brand-dark truncate">${item.emoji} ${item.name}</p>
-                                <p class="text-xs font-extrabold ${checked ? 'text-emerald-700' : 'text-red-600'}">
-                                    ${formatFCFA(item.price)} • ${checked ? 'Disponible au menu' : 'Épuisé aujourd’hui'}
-                                </p>
-                            </div>
-                        </div>
-                        <div class="flex items-center gap-2 shrink-0">
-                            <input 
-                                type="checkbox" 
-                                ${checked ? 'checked' : ''} 
-                                onchange="toggleDishAvailability('${item.id}', this.checked)"
-                                class="w-5 h-5 accent-emerald-600 rounded cursor-pointer"
-                            />
-                        </div>
-                    </label>
-                `;
-            }).join('');
-        }
-
-        function toggleDishAvailability(itemId, isAvailable) {
-            dishAvailability[itemId] = Boolean(isAvailable);
-            saveAvailabilityMap();
-            renderManagerDishList();
-            renderMenu();
-            const dish = MENU_ITEMS.find(i => i.id === itemId);
-            if (dish) {
-                showToast(isAvailable ? `✅ ${dish.name} activé au menu` : `⛔ ${dish.name} marqué épuisé`);
-            }
-        }
-
-        function setAllDishesAvailability(status) {
-            MENU_ITEMS.forEach(item => {
-                dishAvailability[item.id] = Boolean(status);
+            window.addEventListener('beforeinstallprompt', (e) => {
+                e.preventDefault();
+                deferredBijouPrompt = e;
             });
-            saveAvailabilityMap();
-            renderManagerDishList();
-            renderMenu();
-            showToast(status ? '✅ Tous les plats sont activés !' : '⛔ Tous les plats sont marqués épuisés.');
         }
 
-        // ==================== MODAL ACCOMPAGNEMENT OBLIGATOIRE ====================
-        function openOptionModal(item) {
-            pendingOptionItem = item;
-            document.getElementById('option-modal-title').textContent = item.name;
-            document.getElementById('option-modal-price').textContent = formatFCFA(item.price);
-            document.getElementById('option-error').classList.add('hidden');
-
-            document.querySelectorAll('input[name="accompaniment"]').forEach(r => { r.checked = false; });
-
-            const previewImg = document.getElementById('option-modal-preview');
-            const previewBadge = document.getElementById('option-modal-preview-badge');
-            if (previewImg) {
-                delete previewImg.dataset.triedPreview;
-                previewImg.onerror = function() {
-                    handleImgError(this, item.previewImage, item.name);
-                };
-                previewImg.src = resolveImgUrl(item.image);
+        async function triggerBijouInstall() {
+            if (deferredBijouPrompt) {
+                deferredBijouPrompt.prompt();
+                await deferredBijouPrompt.userChoice;
+                deferredBijouPrompt = null;
+            } else {
+                const modal = document.getElementById('install-guide-modal');
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
             }
-            if (previewBadge) {
-                previewBadge.textContent = 'Sélectionnez Attiéké ou Alloco';
-            }
-
-            const confirmBtn = document.getElementById('option-confirm-btn');
-            confirmBtn.textContent = 'Choisissez un accompagnement';
-            confirmBtn.className = 'w-full py-3.5 px-5 rounded-2xl font-bold text-white bg-stone-300 cursor-not-allowed transition-all text-sm sm:text-base';
-
-            const modal = document.getElementById('option-modal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
         }
 
-        function closeOptionModal() {
-            pendingOptionItem = null;
-            const modal = document.getElementById('option-modal');
+        function closeInstallGuideModal() {
+            const modal = document.getElementById('install-guide-modal');
             modal.classList.add('hidden');
             modal.classList.remove('flex');
         }
 
-        function enableOptionConfirm() {
-            const selected = document.querySelector('input[name="accompaniment"]:checked');
-            if (!selected || !pendingOptionItem) return;
-
-            document.getElementById('option-error').classList.add('hidden');
-
-            const chosenOption = selected.value;
-            const previewImg = document.getElementById('option-modal-preview');
-            const previewBadge = document.getElementById('option-modal-preview-badge');
-            const optionSrc = (pendingOptionItem.optionImages && pendingOptionItem.optionImages[chosenOption])
-                ? pendingOptionItem.optionImages[chosenOption]
-                : pendingOptionItem.image;
-
-            if (previewImg) {
-                delete previewImg.dataset.triedPreview;
-                previewImg.onerror = function() {
-                    handleImgError(this, pendingOptionItem.previewImage, `${pendingOptionItem.name} + ${chosenOption}`);
-                };
-                previewImg.src = resolveImgUrl(optionSrc);
-            }
-            if (previewBadge) {
-                previewBadge.textContent = `${pendingOptionItem.name} + ${chosenOption}`;
-            }
-
-            const confirmBtn = document.getElementById('option-confirm-btn');
-            confirmBtn.textContent = `Ajouter avec ${chosenOption} • ${formatFCFA(pendingOptionItem.price)}`;
-            confirmBtn.className = 'w-full py-3.5 px-5 rounded-2xl font-bold text-white bg-brand-orange hover:bg-brand-terracotta shadow-md shadow-orange-600/20 active:scale-95 transition-all text-sm sm:text-base cursor-pointer';
+        function handleBijouApkDownload() {
+            window.location.href = BIJOU_APK_DOWNLOAD_URL;
+            showBijouToast("Téléchargement de bijou-restaurant.apk démarré...");
         }
 
-        function confirmOptionAdd() {
-            const selected = document.querySelector('input[name="accompaniment"]:checked');
-            if (!selected) {
-                document.getElementById('option-error').classList.remove('hidden');
-                return;
-            }
-            if (pendingOptionItem) {
-                addToCart(pendingOptionItem, selected.value);
-                closeOptionModal();
-            }
+        let bijouToastTimer = null;
+        function showBijouToast(msg) {
+            const el = document.getElementById('bijou-toast');
+            el.textContent = msg;
+            el.classList.remove('hidden');
+            if (bijouToastTimer) clearTimeout(bijouToastTimer);
+            bijouToastTimer = setTimeout(() => el.classList.add('hidden'), 3500);
         }
 
-        // Cart Management
-        function addToCart(item, option) {
-            const cartKey = option ? `${item.id}__${option}` : item.id;
-            const existing = cart.find(c => c.key === cartKey);
-            const chosenImg = (option && item.optionImages && item.optionImages[option]) ? item.optionImages[option] : item.image;
-
-            if (existing) {
-                existing.qty += 1;
-            } else {
-                cart.push({
-                    key: cartKey,
-                    id: item.id,
-                    name: item.name,
-                    price: item.price,
-                    image: chosenImg,
-                    previewImage: item.previewImage,
-                    option: option,
-                    qty: 1
-                });
-            }
-
-            updateCartUI();
-            showToast(`✅ ${item.name}${option ? ' (' + option + ')' : ''} ajouté !`);
-        }
-
-        function updateItemQty(cartKey, delta) {
-            const idx = cart.findIndex(c => c.key === cartKey);
-            if (idx === -1) return;
-            cart[idx].qty += delta;
-            if (cart[idx].qty <= 0) {
-                cart.splice(idx, 1);
-            }
-            updateCartUI();
-        }
-
-        function removeItem(cartKey) {
-            cart = cart.filter(c => c.key !== cartKey);
-            updateCartUI();
-        }
-
-        function getDeliveryDetails() {
-            const modeInput = document.querySelector('input[name="order-mode"]:checked');
-            const mode = modeInput ? modeInput.value : 'Livraison';
-            if (mode !== 'Livraison') {
-                return { isDelivery: false, fee: 0, zoneLabel: 'Sur place / À emporter' };
-            }
-            const zoneSelect = document.getElementById('delivery-zone');
-            if (!zoneSelect) {
-                return { isDelivery: true, fee: 500, zoneLabel: 'Grand Gbapleu & environs proches' };
-            }
-            const fee = parseInt(zoneSelect.value, 10) || 500;
-            const selectedOption = zoneSelect.options[zoneSelect.selectedIndex];
-            const zoneLabel = selectedOption ? (selectedOption.dataset.label || selectedOption.textContent) : 'Grand Gbapleu';
-            return { isDelivery: true, fee, zoneLabel };
-        }
-
-        function updateCartUI() {
-            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
-            const dishesSubtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
-            const delivery = getDeliveryDetails();
-            const grandTotal = dishesSubtotal + (totalItems > 0 ? delivery.fee : 0);
-
-            // Header Badge
-            const headerBadge = document.getElementById('header-cart-badge');
-            if (totalItems > 0) {
-                headerBadge.textContent = totalItems;
-                headerBadge.classList.remove('hidden');
-            } else {
-                headerBadge.classList.add('hidden');
-            }
-
-            // Floating Bottom Bar
-            const floatingBar = document.getElementById('floating-cart-bar');
-            document.getElementById('floating-count').textContent = totalItems;
-            document.getElementById('floating-total').textContent = formatFCFA(dishesSubtotal);
-
-            if (totalItems > 0) {
-                floatingBar.classList.remove('translate-y-28', 'opacity-0', 'pointer-events-none');
-            } else {
-                floatingBar.classList.add('translate-y-28', 'opacity-0', 'pointer-events-none');
-            }
-
-            // Cart Drawer Content
-            const container = document.getElementById('cart-items-container');
-            const checkoutSection = document.getElementById('checkout-form-section');
-            const cartFooter = document.getElementById('cart-footer');
-            document.getElementById('cart-dishes-subtotal').textContent = formatFCFA(dishesSubtotal);
-
-            const deliveryRow = document.getElementById('cart-delivery-row');
-            if (delivery.isDelivery) {
-                deliveryRow.classList.remove('hidden');
-                document.getElementById('cart-delivery-label').textContent = `Livraison (${delivery.zoneLabel})`;
-                document.getElementById('cart-delivery-fee').textContent = `+ ${formatFCFA(delivery.fee)}`;
-            } else {
-                deliveryRow.classList.add('hidden');
-            }
-
-            document.getElementById('cart-subtotal').textContent = formatFCFA(grandTotal);
-
-            if (cart.length === 0) {
-                container.innerHTML = `
-                    <div class="text-center py-12 px-4 bg-white rounded-3xl border border-orange-200/60">
-                        <span class="text-5xl block mb-3">🍽️</span>
-                        <h4 class="font-serif font-extrabold text-lg text-brand-dark">Votre panier est vide</h4>
-                        <p class="text-sm text-stone-500 mt-1 mb-5">Choisissez un délicieux plat sur notre carte pour commencer votre commande.</p>
-                        <button onclick="closeCart()" class="bg-brand-orange text-white font-bold text-sm px-5 py-2.5 rounded-xl">
-                            Découvrir le menu
-                        </button>
-                    </div>
-                `;
-                checkoutSection.classList.add('hidden');
-                cartFooter.classList.add('hidden');
-            } else {
-                container.innerHTML = cart.map(item => {
-                    const safePreview = (item.previewImage || '').replace(/'/g, "\\'");
-                    const safeName = item.name.replace(/'/g, "\\'");
-                    return `
-                    <div class="bg-white p-3.5 rounded-2xl border border-orange-200/80 flex items-center justify-between gap-3 shadow-2xs">
-                        <div class="flex items-center gap-3 min-w-0">
-                            <img 
-                                src="${resolveImgUrl(item.image)}" 
-                                alt="${item.name}"
-                                onerror="handleImgError(this, '${safePreview}', '${safeName}')"
-                                class="w-12 h-12 rounded-xl object-cover bg-orange-50 shrink-0 border border-orange-100"
-                            />
-                            <div class="min-w-0">
-                                <h5 class="font-bold text-sm text-brand-dark truncate">${item.name}</h5>
-                                ${item.option ? `<span class="inline-block text-[11px] font-bold text-brand-orange bg-orange-50 px-2 py-0.5 rounded-md mt-0.5">+ ${item.option}</span>` : ''}
-                                <p class="text-xs font-extrabold text-stone-600 mt-0.5">${formatFCFA(item.price * item.qty)}</p>
-                            </div>
-                        </div>
-
-                        <div class="flex items-center gap-1.5 shrink-0">
-                            <button onclick="updateItemQty('${item.key}', -1)" class="w-8 h-8 rounded-xl bg-stone-100 hover:bg-stone-200 font-extrabold text-brand-dark flex items-center justify-center">−</button>
-                            <span class="w-6 text-center text-sm font-extrabold">${item.qty}</span>
-                            <button onclick="updateItemQty('${item.key}', 1)" class="w-8 h-8 rounded-xl bg-orange-100 hover:bg-orange-200 text-brand-orange font-extrabold flex items-center justify-center">+</button>
-                            <button onclick="removeItem('${item.key}')" title="Supprimer" class="ml-1 p-1.5 text-stone-400 hover:text-red-500">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
-                            </button>
-                        </div>
-                    </div>
-                `;
-                }).join('');
-
-                checkoutSection.classList.remove('hidden');
-                cartFooter.classList.remove('hidden');
-            }
-        }
-
-        // Cart Drawer Open / Close
-        function openCart() {
-            const drawer = document.getElementById('cart-drawer');
-            drawer.classList.remove('hidden');
-            drawer.classList.add('flex');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeCart() {
-            const drawer = document.getElementById('cart-drawer');
-            drawer.classList.add('hidden');
-            drawer.classList.remove('flex');
-            document.body.style.overflow = '';
-        }
-
-        function toggleAddressField() {
-            const mode = document.querySelector('input[name="order-mode"]:checked').value;
-            const addrWrapper = document.getElementById('address-wrapper');
-            if (mode === 'Livraison') {
-                addrWrapper.classList.remove('hidden');
-            } else {
-                addrWrapper.classList.add('hidden');
-            }
-            updateCartUI();
-        }
-
-        function showToast(msg) {
-            const toast = document.getElementById('toast');
-            const toastMsg = document.getElementById('toast-message');
-            if (!toast || !toastMsg) return;
-            toastMsg.textContent = msg;
-            toast.classList.remove('opacity-0', '-translate-y-4');
-            clearTimeout(window.__toastTimer);
-            window.__toastTimer = setTimeout(() => {
-                toast.classList.add('opacity-0', '-translate-y-4');
-            }, 2400);
-        }
-
-        function checkoutWhatsApp() {
-            const name = document.getElementById('cust-name').value.trim();
-            const mode = document.querySelector('input[name="order-mode"]:checked').value;
-            const address = document.getElementById('cust-address').value.trim();
-            const payment = document.getElementById('payment-method').value;
-            const errorEl = document.getElementById('checkout-error');
-
-            if (!name || (mode === 'Livraison' && !address)) {
-                errorEl.classList.remove('hidden');
-                return;
-            }
-            errorEl.classList.add('hidden');
-
-            // Vérification de dernière minute au cas où un plat vient d'être épuisé
-            const unavailableInCart = cart.find(c => !isDishAvailable(c.id));
-            if (unavailableInCart) {
-                closeCart();
-                showUnavailableNotification(unavailableInCart);
-                return;
-            }
-
-            const dishesSubtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
-            const delivery = getDeliveryDetails();
-            const grandTotal = dishesSubtotal + delivery.fee;
-
-            const lines = [
-                `🍽️ *NOUVELLE COMMANDE — RESTAURANT BIJOU*`,
-                `📍 *Grand Gbapleu, Man*`,
-                `--------------------------------`,
-                `👤 *Client :* ${name}`,
-                `🛵 *Mode :* ${mode}`
-            ];
-
-            if (mode === 'Livraison') {
-                lines.push(`🗺️ *Zone :* ${delivery.zoneLabel} (${formatFCFA(delivery.fee)})`);
-                lines.push(`🏠 *Lieu précis :* ${address}`);
-            }
-
-            lines.push(`💳 *Paiement :* ${payment}`);
-            lines.push(`--------------------------------`);
-            lines.push(`🍲 *DÉTAIL DES PLATS :*`);
-
-            cart.forEach(item => {
-                const optionText = item.option ? ` (${item.option})` : '';
-                lines.push(`• ${item.qty}x ${item.name}${optionText} — ${formatFCFA(item.price * item.qty)}`);
-            });
-
-            lines.push(`--------------------------------`);
-            lines.push(`🧾 *Sous-total plats :* ${formatFCFA(dishesSubtotal)}`);
-            if (mode === 'Livraison') {
-                lines.push(`🛵 *Frais de livraison :* ${formatFCFA(delivery.fee)}`);
-            }
-            lines.push(`💰 *TOTAL À PAYER : ${formatFCFA(grandTotal)}*`);
-            lines.push(``);
-            lines.push(`Merci de confirmer ma commande ! 🙏`);
-
-            const message = encodeURIComponent(lines.join('\n'));
-            const whatsappUrl = `https://wa.me/2250714813043?text=${message}`;
-            window.open(whatsappUrl, '_blank', 'noopener');
-        }
-
-        // Met à jour automatiquement le badge Ouvert (8h - 17h) / Fermé selon l'heure actuelle
-        function updateOpeningStatus() {
-            const now = new Date();
-            const hour = now.getHours();
-            const isOpen = hour >= 8 && hour < 17;
-            const badge = document.getElementById('status-badge');
-            const dot = document.getElementById('status-dot');
-            const text = document.getElementById('status-text');
-
-            if (!badge || !dot || !text) return;
-
-            if (isOpen) {
-                badge.className = 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800';
-                dot.className = 'w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping';
-                text.textContent = 'Ouvert (8h - 17h)';
-            } else {
-                badge.className = 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-red-100 text-red-800';
-                dot.className = 'w-1.5 h-1.5 rounded-full bg-red-500';
-                text.textContent = 'Fermé • 8h - 17h';
-            }
-        }
-
-        // Initialize on load
         window.addEventListener('DOMContentLoaded', () => {
-            updateOpeningStatus();
-            const heroVisual = document.getElementById('hero-dish-visual');
-            const featuredDish = MENU_ITEMS.find(i => i.id === 'poulet-braise');
-            if (heroVisual && featuredDish) {
-                const safePreview = (featuredDish.previewImage || '').replace(/'/g, "\\'");
-                heroVisual.innerHTML = `
-                    <img 
-                        src="${resolveImgUrl(featuredDish.image)}" 
-                        alt="${featuredDish.name} - Restaurant BIJOU" 
-                        onerror="handleImgError(this, '${safePreview}', 'Poulet Braisé BIJOU')"
-                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none"></div>
-                    <div class="absolute top-3 left-3 bg-brand-orange text-white text-xs font-extrabold px-3 py-1 rounded-full shadow">
-                        ⭐ Coup de cœur
-                    </div>
-                    <div class="absolute bottom-3 right-3 bg-black/60 backdrop-blur-xs text-white text-[11px] font-semibold px-2.5 py-1 rounded-lg">
-                        🔍 Cliquer pour agrandir
-                    </div>
-                `;
-            }
             renderMenu();
-            updateCartUI();
+            setupBijouPwa();
         });
     </script>
 </body>
