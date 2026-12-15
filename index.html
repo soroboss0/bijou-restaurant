@@ -1885,8 +1885,8 @@
         }
 
         // --- 4. ESPACE LIVREURS EN ATTENTE, NOTIFICATIONS CLIENT & ÉNUMÉRATEUR GESTIONNAIRE ---
-        // Aucun livreur fictif pré-enregistré : chaque livreur crée librement son compte et son code personnel (min. 8 caractères)
-        const STORAGE_KEY_ACCOUNTS = 'sinaly_express_ops_profiles_v2';
+        // Aucun livreur pré-enregistré et boîtes initialisées à vide
+        const STORAGE_KEY_ACCOUNTS = 'sinaly_express_ops_profiles_clean_v3';
 
         const defaultOpsProfiles = [
             {
@@ -1900,6 +1900,10 @@
 
         function loadOpsProfiles() {
             try {
+                // Nettoyer d'éventuelles anciennes versions contenant des profils livreurs enregistrés
+                localStorage.removeItem('sinaly_express_ops_profiles_v1');
+                localStorage.removeItem('sinaly_express_ops_profiles_v2');
+
                 const saved = localStorage.getItem(STORAGE_KEY_ACCOUNTS);
                 if (saved) {
                     const parsed = JSON.parse(saved);
@@ -1924,114 +1928,8 @@
         let currentOpsSession = null;  // { id, code, role, name, driverProfile }
         let activeClientOrderId = null;
 
-        // Stockage partagé des demandes de livraison (sans livreur pré-attribué)
-        let deliveriesStore = [
-            {
-                id: "CMD-101",
-                time: "14:10",
-                service: "Colis Express",
-                detail: "Petit colis (1 000 FCFA)",
-                origin: "Man — Quartier Commerce / Gare Routière",
-                destination: "Man — Quartier Libreville",
-                clientName: "Konan Aristide",
-                clientPhone: "07 48 21 90 11",
-                payment: "Wave Mobile Money",
-                amount: 1000,
-                pin: "3914",
-                status: "pending",
-                driver: null
-            },
-            {
-                id: "CMD-102",
-                time: "14:18",
-                service: "Repas & Resto",
-                detail: "Poulet Braisé + Attiéké & Alloco",
-                origin: "Maquis Le Tonkpi — Quartier Commerce",
-                destination: "Man — Grand Gbapleu / Petit Gbapleu",
-                clientName: "Coulibaly Fatou",
-                clientPhone: "05 64 12 88 30",
-                payment: "Orange Money",
-                amount: 4500,
-                pin: "7205",
-                status: "pending",
-                driver: null
-            }
-        ];
-
-        function loadOpsProfiles() {
-            try {
-                const saved = localStorage.getItem(STORAGE_KEY_ACCOUNTS);
-                if (saved) {
-                    const parsed = JSON.parse(saved);
-                    if (Array.isArray(parsed) && parsed.length > 0) return parsed;
-                }
-            } catch (e) {
-                // Fallback sur les profils par défaut
-            }
-            return JSON.parse(JSON.stringify(defaultOpsProfiles));
-        }
-
-        function saveOpsProfiles() {
-            try {
-                localStorage.setItem(STORAGE_KEY_ACCOUNTS, JSON.stringify(opsProfiles));
-            } catch (e) {
-                // Ignorer si le stockage local est restreint
-            }
-        }
-
-        let opsProfiles = loadOpsProfiles();
-        let currentOpsTab = 'drivers'; // 'drivers' | 'manager'
-        let currentOpsSession = null;  // { id, code, role, name, driverProfile }
-        let activeClientOrderId = null;
-
-        // Stockage partagé des demandes de livraison
-        let deliveriesStore = [
-            {
-                id: "CMD-101",
-                time: "14:10",
-                service: "Colis Express",
-                detail: "Petit colis (1 000 FCFA)",
-                origin: "Man — Quartier Commerce / Gare Routière",
-                destination: "Man — Quartier Libreville",
-                clientName: "Konan Aristide",
-                clientPhone: "07 48 21 90 11",
-                payment: "Wave Mobile Money",
-                amount: 1000,
-                pin: "3914",
-                status: "pending",
-                driver: null
-            },
-            {
-                id: "CMD-102",
-                time: "14:18",
-                service: "Repas & Resto",
-                detail: "Poulet Braisé + Attiéké & Alloco",
-                origin: "Maquis Le Tonkpi — Quartier Commerce",
-                destination: "Man — Grand Gbapleu / Petit Gbapleu",
-                clientName: "Coulibaly Fatou",
-                clientPhone: "05 64 12 88 30",
-                payment: "Orange Money",
-                amount: 4500,
-                pin: "7205",
-                status: "pending",
-                driver: null
-            },
-            {
-                id: "CMD-103",
-                time: "13:45",
-                service: "Colis Express",
-                detail: "Colis moyen (1 500 FCFA)",
-                origin: "Man — Quartier Kôkô / Air France",
-                destination: "Man — Université Polytechnique / CAFOP",
-                clientName: "Diallo Mamadou",
-                clientPhone: "01 40 77 19 52",
-                payment: "Espèces à la livraison (Cash)",
-                amount: 1500,
-                pin: "6180",
-                status: "validated",
-                driver: "Abdoulaye Koné (MAN-4892-CI)"
-            }
-        ];
+        // Boîte des demandes de livraison entièrement vidée au démarrage
+        let deliveriesStore = [];
 
         // Signal sonore doux lors d'une notification client
         function playNotificationChime() {
@@ -2453,40 +2351,6 @@
             showToast(`Profil enregistré et session ouverte pour ${currentOpsSession.name} !`, 'success');
         }
 
-            if (newCode.length < 8) {
-                errMsg.querySelector('span').textContent = 'Le nouveau code doit contenir au moins 8 caractères.';
-                errMsg.classList.remove('hidden');
-                return;
-            }
-
-            if (newCode !== confirmCode) {
-                errMsg.querySelector('span').textContent = 'La confirmation ne correspond pas au nouveau code.';
-                errMsg.classList.remove('hidden');
-                return;
-            }
-
-            const codeAlreadyTaken = opsProfiles.some(p => p.id !== profile.id && p.code.toLowerCase() === newCode.toLowerCase());
-            if (codeAlreadyTaken) {
-                errMsg.querySelector('span').textContent = 'Ce code est déjà utilisé par un autre compte. Choisissez un code unique.';
-                errMsg.classList.remove('hidden');
-                return;
-            }
-
-            profile.code = newCode;
-            saveOpsProfiles();
-
-            document.getElementById('setup-current-code').value = '';
-            document.getElementById('setup-new-code').value = '';
-            document.getElementById('setup-confirm-code').value = '';
-            errMsg.classList.add('hidden');
-
-            currentOpsSession = { ...profile };
-            switchAuthSubtab('login');
-            updateOpsAccessVisibility();
-            renderAllDeliverySpaces();
-            showToast(`Votre nouveau code personnel a été enregistré et votre session est ouverte !`, 'success');
-        }
-
         function openChangeCodeModal() {
             if (!currentOpsSession) return;
             const modal = document.getElementById('change-code-modal');
@@ -2738,6 +2602,42 @@
                             </tr>
                         `;
                     }).join('');
+                }
+            }
+
+            // 5. Historique complet des livraisons acceptées et validées (Gestionnaire)
+            const allOrdersBody = document.getElementById('manager-all-orders-body');
+            const filterDriverSelect = document.getElementById('mgr-filter-driver');
+            if (allOrdersBody) {
+                const selectedFilter = filterDriverSelect ? filterDriverSelect.value : 'ALL';
+                const processedOrders = deliveriesStore.filter(o =>
+                    (o.status === 'accepted' || o.status === 'validated') &&
+                    (selectedFilter === 'ALL' || o.driver === selectedFilter)
+                );
+
+                if (processedOrders.length === 0) {
+                    allOrdersBody.innerHTML = `
+                        <tr>
+                            <td colspan="7" class="py-8 px-6 text-center text-slate-400 text-xs">
+                                Aucune livraison acceptée ou validée enregistrée pour le moment.
+                            </td>
+                        </tr>`;
+                } else {
+                    allOrdersBody.innerHTML = processedOrders.map(order => `
+                        <tr class="hover:bg-slate-50/80 transition-colors">
+                            <td class="py-4 px-6 font-mono text-xs font-bold text-navy-900">#${order.id}<br><span class="text-slate-400 font-normal">${order.time}</span></td>
+                            <td class="py-4 px-6 text-xs"><strong class="text-navy-900">${order.service}</strong><br><span class="text-slate-500">${order.detail}</span></td>
+                            <td class="py-4 px-6 text-xs text-slate-600">${order.origin} → <strong>${order.destination}</strong></td>
+                            <td class="py-4 px-6 text-xs"><strong>${order.clientName}</strong><br><span class="text-slate-500">${order.clientPhone}</span></td>
+                            <td class="py-4 px-6 text-xs font-bold text-navy-900">${order.driver || '—'}</td>
+                            <td class="py-4 px-6 text-center">
+                                <span class="px-2.5 py-1 rounded-full text-xs font-bold ${order.status === 'validated' ? 'bg-emerald-100 text-emerald-700' : 'bg-blue-100 text-blue-700'}">
+                                    ${order.status === 'validated' ? 'Validée' : 'En cours'}
+                                </span>
+                            </td>
+                            <td class="py-4 px-6 text-right font-display font-extrabold text-navy-900">${order.amount.toLocaleString('fr-FR')} FCFA</td>
+                        </tr>
+                    `).join('');
                 }
             }
         }
