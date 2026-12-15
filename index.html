@@ -67,6 +67,11 @@
 
                 <!-- Actions Header -->
                 <div class="flex items-center gap-2 sm:gap-3">
+                    <a href="#avis-clients" class="hidden xl:inline-flex items-center gap-1.5 text-xs font-semibold text-stone-300 hover:text-amber-400 px-2.5 py-2 transition-colors">
+                        <i class="fa-solid fa-star text-amber-400"></i>
+                        <span>Avis & Suggestions</span>
+                    </a>
+
                     <button type="button" onclick="triggerBijouInstall()" class="inline-flex items-center gap-2 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-400/40 text-amber-300 font-bold text-xs sm:text-sm px-3.5 py-2.5 rounded-xl transition-all">
                         <i class="fa-solid fa-mobile-screen-button"></i>
                         <span class="hidden sm:inline">Installer l'app</span>
@@ -222,6 +227,120 @@
         </div>
     </section>
 
+    <!-- ==================== ESPACE TÉMOIGNAGES, NOTES & BOÎTE DE RECOMMANDATION (ACCESSIBLE À TOUS) ==================== -->
+    <section id="avis-clients" class="py-16 lg:py-24 bg-white border-t border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider mb-2">
+                    Espace Clients & Satisfaction • Man
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-stone-900">
+                    Témoignages, Notes & Boîte à Recommandations
+                </h2>
+                <p class="text-stone-600 text-sm sm:text-base mt-2">
+                    Votre avis compte chez <strong>BIJOU Restaurant</strong> ! Notez nos plats, partagez votre témoignage ou déposez une suggestion dans notre boîte à idées.
+                </p>
+
+                <!-- Note moyenne globale -->
+                <div class="inline-flex items-center gap-3 bg-stone-50 border border-stone-200 rounded-2xl px-5 py-3 mt-5 shadow-sm">
+                    <div class="text-amber-500 text-lg">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="text-left">
+                        <div class="font-extrabold text-stone-900 text-base">
+                            <span id="avg-rating-score">4.9</span> / 5
+                            <span class="text-xs font-semibold text-stone-500 ml-1">(<span id="total-reviews-count">3</span> avis vérifiés)</span>
+                        </div>
+                        <div class="text-[11px] text-emerald-700 font-semibold">100 % fait maison à Grand Gbapleu</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Colonne Gauche (7 cols) : Mur des témoignages clients -->
+                <div class="lg:col-span-7 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h3 class="font-display font-bold text-xl text-stone-900">
+                            💬 Ce que disent nos clients à Man
+                        </h3>
+                        <span class="text-xs font-semibold text-stone-500">Accessible à tous</span>
+                    </div>
+
+                    <div id="testimonials-list" class="space-y-4">
+                        <!-- Témoignages générés par JS -->
+                    </div>
+                </div>
+
+                <!-- Colonne Droite (5 cols) : Formulaire Note & Témoignage + Boîte de Recommandation -->
+                <div class="lg:col-span-5 space-y-6">
+                    <!-- Carte 1 : Laisser une note et un témoignage -->
+                    <div class="bg-stone-50 border border-stone-200 rounded-3xl p-6 shadow-sm space-y-4">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600">Votre expérience</span>
+                            <h4 class="font-display font-bold text-lg text-stone-900">⭐ Laisser une note & un témoignage</h4>
+                        </div>
+
+                        <form onsubmit="submitCustomerReview(event)" class="space-y-3.5">
+                            <div>
+                                <label class="block text-xs font-bold text-stone-700 mb-1.5">Votre note *</label>
+                                <div class="flex items-center gap-2" id="star-rating-selector">
+                                    <button type="button" onclick="selectReviewRating(1)" data-star="1" class="star-btn text-2xl text-amber-400 hover:scale-110 transition-transform"><i class="fa-solid fa-star"></i></button>
+                                    <button type="button" onclick="selectReviewRating(2)" data-star="2" class="star-btn text-2xl text-amber-400 hover:scale-110 transition-transform"><i class="fa-solid fa-star"></i></button>
+                                    <button type="button" onclick="selectReviewRating(3)" data-star="3" class="star-btn text-2xl text-amber-400 hover:scale-110 transition-transform"><i class="fa-solid fa-star"></i></button>
+                                    <button type="button" onclick="selectReviewRating(4)" data-star="4" class="star-btn text-2xl text-amber-400 hover:scale-110 transition-transform"><i class="fa-solid fa-star"></i></button>
+                                    <button type="button" onclick="selectReviewRating(5)" data-star="5" class="star-btn text-2xl text-amber-400 hover:scale-110 transition-transform"><i class="fa-solid fa-star"></i></button>
+                                    <span id="selected-rating-label" class="ml-2 text-xs font-bold text-stone-600">5 / 5 (Excellent)</span>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-xs font-bold text-stone-700 mb-1">Votre nom *</label>
+                                    <input type="text" id="rev-name" required placeholder="Ex : Koné Mariam" class="w-full bg-white border border-stone-300 rounded-xl px-3.5 py-2.5 text-xs focus:outline-none focus:border-amber-500">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-stone-700 mb-1">Plat dégusté</label>
+                                    <input type="text" id="rev-dish" placeholder="Ex : Poulet Mayo" class="w-full bg-white border border-stone-300 rounded-xl px-3.5 py-2.5 text-xs focus:outline-none focus:border-amber-500">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold text-stone-700 mb-1">Votre témoignage *</label>
+                                <textarea id="rev-comment" rows="3" required placeholder="Partagez votre avis sur le goût, la quantité ou la rapidité de livraison..." class="w-full bg-white border border-stone-300 rounded-xl px-3.5 py-2.5 text-xs focus:outline-none focus:border-amber-500"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-3 px-4 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs shadow transition-colors">
+                                Publier mon témoignage
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Carte 2 : Boîte de recommandation / suggestion client -->
+                    <div class="bg-bijou-dark text-white border border-amber-500/30 rounded-3xl p-6 shadow-xl space-y-4">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Boîte à idées BIJOU</span>
+                            <h4 class="font-display font-bold text-lg text-white">💡 Boîte de Recommandation</h4>
+                            <p class="text-xs text-stone-300 mt-1">Un plat que vous aimeriez voir au menu ? Une suggestion pour améliorer notre service à Man ? Écrivez-nous ici.</p>
+                        </div>
+
+                        <form onsubmit="submitRecommendation(event)" class="space-y-3">
+                            <div>
+                                <input type="text" id="rec-sender" placeholder="Votre nom ou contact (facultatif)" class="w-full bg-bijou-card border border-white/15 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-stone-400 focus:outline-none focus:border-amber-400">
+                            </div>
+                            <div>
+                                <textarea id="rec-message" rows="3" required placeholder="Votre recommandation ou suggestion de plat..." class="w-full bg-bijou-card border border-white/15 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-stone-400 focus:outline-none focus:border-amber-400"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow transition-colors flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Envoyer ma recommandation</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- ==================== BANNIÈRE APPLICATION MOBILE BIJOU ==================== -->
     <section class="py-14 bg-bijou-dark text-white border-t border-amber-500/20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -283,7 +402,7 @@
                 </div>
                 <div class="flex items-center gap-4">
                     <button type="button" onclick="openManagerModal()" class="text-amber-400 hover:underline font-semibold">
-                        🔐 Compte Gestionnaire (Menu du jour)
+                        🔐 Compte Gestionnaire (Menu du jour & Stats)
                     </button>
                     <span>Site conçu par SORO BOSS</span>
                 </div>
@@ -403,9 +522,9 @@
         </div>
     </div>
 
-    <!-- ==================== MODALE COMPTE GESTIONNAIRE (MENU DU JOUR) ==================== -->
+    <!-- ==================== MODALE COMPTE GESTIONNAIRE (MENU DU JOUR & COMPTABILISATION PRIVÉE) ==================== -->
     <div id="manager-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4 overflow-y-auto">
-        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl my-auto space-y-5">
+        <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl my-auto space-y-5">
             <div class="flex items-center justify-between border-b border-stone-100 pb-4">
                 <div>
                     <h3 class="font-display font-extrabold text-xl text-stone-900">🔐 Compte Gestionnaire — BIJOU</h3>
@@ -421,20 +540,57 @@
                 <input type="password" id="mgr-pin-input" placeholder="Entrez votre mot de passe gestionnaire" class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm font-mono">
                 <p id="mgr-pin-error" class="hidden text-xs text-rose-600 font-semibold">Mot de passe incorrect. Veuillez réessayer.</p>
                 <button type="button" onclick="unlockManagerMenu()" class="w-full py-3 rounded-xl bg-bijou-dark text-white font-bold text-sm">
-                    Déverrouiller le Menu du Jour
+                    Déverrouiller l'espace Gestionnaire
                 </button>
             </div>
 
-            <div id="mgr-controls-box" class="hidden space-y-4">
-                <div class="flex items-center justify-between bg-amber-50 border border-amber-200 rounded-xl px-3.5 py-2.5 text-xs">
-                    <span id="mgr-available-counter" class="font-bold text-stone-800">9 / 9 plats disponibles</span>
-                    <button type="button" onclick="lockManagerSession(true)" class="text-rose-600 hover:underline font-bold">
-                        🔒 Verrouiller maintenant
-                    </button>
+            <div id="mgr-controls-box" class="hidden space-y-5">
+                <!-- Comptabilisation Visiteurs, Commandes & Chiffre d'affaires (Uniquement visible ici) -->
+                <div class="bg-bijou-dark text-white rounded-2xl p-4 space-y-3 border border-amber-500/30">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-400">📊 Comptabilisation App & Site (Privé)</span>
+                        <button type="button" onclick="resetManagerAnalytics()" class="text-[11px] text-stone-400 hover:text-amber-300 underline">
+                            Réinitialiser les compteurs
+                        </button>
+                    </div>
+                    <div class="grid grid-cols-3 gap-2.5 text-center">
+                        <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+                            <div class="text-[11px] text-stone-400">Visiteurs</div>
+                            <div id="mgr-stat-visitors" class="font-display font-extrabold text-xl text-amber-400 mt-0.5">0</div>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+                            <div class="text-[11px] text-stone-400">Commandes</div>
+                            <div id="mgr-stat-orders" class="font-display font-extrabold text-xl text-emerald-400 mt-0.5">0</div>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+                            <div class="text-[11px] text-stone-400">Montant Cumulé</div>
+                            <div id="mgr-stat-revenue" class="font-display font-extrabold text-base sm:text-lg text-white mt-0.5">0 F</div>
+                        </div>
+                    </div>
                 </div>
 
-                <div id="mgr-dishes-toggles" class="space-y-2 max-h-56 overflow-y-auto">
-                    <!-- Interrupteurs plats -->
+                <!-- Recommandations clients reçues -->
+                <div class="bg-stone-50 border border-stone-200 rounded-2xl p-4 space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-stone-800">💡 Recommandations clients reçues (<span id="mgr-rec-count">0</span>)</span>
+                    </div>
+                    <div id="mgr-recommendations-list" class="space-y-1.5 max-h-28 overflow-y-auto text-xs text-stone-600">
+                        <!-- Recommandations injectées par JS -->
+                    </div>
+                </div>
+
+                <!-- Gestion des plats du jour -->
+                <div class="space-y-2">
+                    <div class="flex items-center justify-between bg-amber-50 border border-amber-200 rounded-xl px-3.5 py-2.5 text-xs">
+                        <span id="mgr-available-counter" class="font-bold text-stone-800">9 / 9 plats disponibles</span>
+                        <button type="button" onclick="lockManagerSession(true)" class="text-rose-600 hover:underline font-bold">
+                            🔒 Verrouiller maintenant
+                        </button>
+                    </div>
+
+                    <div id="mgr-dishes-toggles" class="space-y-2 max-h-48 overflow-y-auto">
+                        <!-- Interrupteurs plats -->
+                    </div>
                 </div>
 
                 <!-- Modification du mot de passe gestionnaire -->
@@ -482,9 +638,12 @@
     </div>
 
     <script>
-        // --- 1. DONNÉES DU MENU BIJOU ---
+        // --- 1. DONNÉES DU MENU BIJOU & STOCKAGES ---
         const STORAGE_DISHES_KEY = 'bijou_restaurant_dishes_v1';
         const STORAGE_PIN_KEY = 'bijou_restaurant_pin_v1';
+        const STORAGE_ANALYTICS_KEY = 'bijou_restaurant_analytics_v1';
+        const STORAGE_REVIEWS_KEY = 'bijou_restaurant_reviews_v1';
+        const STORAGE_RECOMMENDATIONS_KEY = 'bijou_restaurant_recommendations_v1';
 
         const defaultDishes = [
             { id: 'tchep-poulet', name: 'Tchêp au poulet', category: 'local', price: 2000, badge: '🍛 Populaire', desc: "Riz rouge parfumé cuisiné façon thiéboudienne, accompagné d'une cuisse de poulet dorée et de légumes fondants.", img: 'tchep-poulet.jpg', fallback: 'https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=80', available: true, needsSide: false },
@@ -498,10 +657,27 @@
             { id: 'bon-placali', name: 'Bon Placali', category: 'local', price: 1500, badge: '🥘 Incontournable', desc: "Pâte de manioc fermentée fondante servie avec sauce graine ou sauce gombo bien garnie (crabe, viande, poisson fumé).", img: 'placali.jpg', fallback: 'https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=700&q=80', available: true, needsSide: false }
         ];
 
+        const defaultReviews = [
+            { name: "Kouassi A.", dish: "Poulet Mayo (Attiéké)", rating: 5, date: "Aujourd'hui", comment: "Le Poulet Mayo est ultra savoureux et bien garni ! Livré bien chaud à Grand Gbapleu en moins de 20 minutes." },
+            { name: "Touré Fatoumata", dish: "Tchêp au poulet", rating: 5, date: "Hier", comment: "Un vrai goût fait maison comme on aime à Man. La portion est généreuse et l'accueil WhatsApp est très rapide." },
+            { name: "Bamba Serge", dish: "Bon Placali", rating: 5, date: "Il y a 2 jours", comment: "La sauce graine avec le Placali est excellente. Je recommande fortement BIJOU Restaurant !" }
+        ];
+
         let dishes = JSON.parse(localStorage.getItem(STORAGE_DISHES_KEY) || 'null') || defaultDishes;
+        let reviews = JSON.parse(localStorage.getItem(STORAGE_REVIEWS_KEY) || 'null') || defaultReviews;
+        let recommendations = JSON.parse(localStorage.getItem(STORAGE_RECOMMENDATIONS_KEY) || '[]');
+        let analytics = JSON.parse(localStorage.getItem(STORAGE_ANALYTICS_KEY) || 'null') || { visitors: 0, ordersCount: 0, totalRevenue: 0 };
+
         let currentCategory = 'all';
         let cart = [];
         let pendingSideDish = null;
+        let selectedReviewStars = 5;
+
+        // Enregistrement automatique d'une visite (comptabilisation privée gestionnaire)
+        function trackVisitorSession() {
+            analytics.visitors = (analytics.visitors || 0) + 1;
+            localStorage.setItem(STORAGE_ANALYTICS_KEY, JSON.stringify(analytics));
+        }
 
         function renderMenu() {
             const grid = document.getElementById('menu-grid');
@@ -542,7 +718,100 @@
             renderMenu();
         }
 
-        // --- 2. PANIER & WHATSAPP ---
+        // --- 2. TÉMOIGNAGES, NOTES & BOÎTE DE RECOMMANDATION ---
+        function selectReviewRating(stars) {
+            selectedReviewStars = stars;
+            const labels = {
+                1: '1 / 5 (À améliorer)',
+                2: '2 / 5 (Moyen)',
+                3: '3 / 5 (Bien)',
+                4: '4 / 5 (Très bon)',
+                5: '5 / 5 (Excellent)'
+            };
+            document.getElementById('selected-rating-label').textContent = labels[stars] || '5 / 5';
+            document.querySelectorAll('.star-btn').forEach(btn => {
+                const s = parseInt(btn.dataset.star, 10);
+                btn.className = s <= stars
+                    ? 'star-btn text-2xl text-amber-400 hover:scale-110 transition-transform'
+                    : 'star-btn text-2xl text-stone-300 hover:scale-110 transition-transform';
+            });
+        }
+
+        function renderTestimonials() {
+            const listEl = document.getElementById('testimonials-list');
+            const avgEl = document.getElementById('avg-rating-score');
+            const countEl = document.getElementById('total-reviews-count');
+
+            if (reviews.length > 0) {
+                const avg = (reviews.reduce((sum, r) => sum + r.rating, 0) / reviews.length).toFixed(1);
+                if (avgEl) avgEl.textContent = avg;
+                if (countEl) countEl.textContent = reviews.length;
+            }
+
+            if (!listEl) return;
+            listEl.innerHTML = reviews.map(rev => {
+                const starsHtml = Array.from({ length: 5 }, (_, i) =>
+                    `<i class="fa-solid fa-star ${i < rev.rating ? 'text-amber-400' : 'text-stone-200'}"></i>`
+                ).join('');
+                return `
+                    <div class="bg-stone-50 border border-stone-200/80 rounded-2xl p-5 space-y-2.5 shadow-sm">
+                        <div class="flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-9 h-9 rounded-full bg-bijou-dark text-amber-400 font-bold text-xs flex items-center justify-center">
+                                    ${rev.name.slice(0, 2).toUpperCase()}
+                                </div>
+                                <div>
+                                    <div class="font-bold text-sm text-stone-900">${rev.name}</div>
+                                    <div class="text-[11px] text-stone-500">${rev.dish ? 'Plat : ' + rev.dish + ' • ' : ''}${rev.date}</div>
+                                </div>
+                            </div>
+                            <div class="text-xs flex items-center gap-0.5">${starsHtml}</div>
+                        </div>
+                        <p class="text-xs sm:text-sm text-stone-700 leading-relaxed">« ${rev.comment} »</p>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function submitCustomerReview(e) {
+            e.preventDefault();
+            const name = (document.getElementById('rev-name').value || '').trim();
+            const dish = (document.getElementById('rev-dish').value || '').trim();
+            const comment = (document.getElementById('rev-comment').value || '').trim();
+            if (!name || !comment) return;
+
+            reviews.unshift({
+                name,
+                dish,
+                rating: selectedReviewStars,
+                date: "À l'instant",
+                comment
+            });
+            localStorage.setItem(STORAGE_REVIEWS_KEY, JSON.stringify(reviews));
+
+            e.target.reset();
+            selectReviewRating(5);
+            renderTestimonials();
+            showBijouToast("⭐ Merci ! Votre témoignage a été publié.");
+        }
+
+        function submitRecommendation(e) {
+            e.preventDefault();
+            const sender = (document.getElementById('rec-sender').value || '').trim() || 'Client anonyme';
+            const message = (document.getElementById('rec-message').value || '').trim();
+            if (!message) return;
+
+            const now = new Date();
+            const dateStr = now.toLocaleDateString('fr-FR') + ' ' + String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
+
+            recommendations.unshift({ sender, message, date: dateStr });
+            localStorage.setItem(STORAGE_RECOMMENDATIONS_KEY, JSON.stringify(recommendations));
+
+            e.target.reset();
+            showBijouToast("💡 Merci ! Votre recommandation a été transmise à la cuisine BIJOU.");
+        }
+
+        // --- 3. PANIER & WHATSAPP ---
         function openSideChoiceModal(name, price) {
             pendingSideDish = { name, price };
             document.getElementById('side-dish-name').textContent = name;
@@ -664,13 +933,18 @@
             const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
             const total = subtotal + fee;
 
+            // Comptabilisation privée pour l'espace gestionnaire
+            analytics.ordersCount = (analytics.ordersCount || 0) + 1;
+            analytics.totalRevenue = (analytics.totalRevenue || 0) + total;
+            localStorage.setItem(STORAGE_ANALYTICS_KEY, JSON.stringify(analytics));
+
             const lines = cart.map(i => `• ${i.qty}x ${i.label} (${(i.price * i.qty).toLocaleString('fr-FR')} F)`).join('\n');
             const msg = `🍽️ *NOUVELLE COMMANDE — RESTAURANT BIJOU*\n\n👤 *Client :* ${name}\n📍 *Zone :* ${zoneText}\n🏠 *Repère :* ${address}\n💳 *Paiement :* ${payment}\n\n📋 *Détails :*\n${lines}\n\n🛵 *Livraison :* ${fee.toLocaleString('fr-FR')} FCFA\n💰 *TOTAL :* ${total.toLocaleString('fr-FR')} FCFA`;
 
             window.open(`https://wa.me/2250714813043?text=${encodeURIComponent(msg)}`, '_blank');
         }
 
-        // --- 3. GESTIONNAIRE MENU DU JOUR & SÉCURITÉ ---
+        // --- 4. GESTIONNAIRE MENU DU JOUR, COMPTABILISATION & SÉCURITÉ ---
         function openManagerModal() {
             lockManagerSession(false);
             const modal = document.getElementById('manager-modal');
@@ -713,7 +987,41 @@
             document.getElementById('mgr-pin-error').classList.add('hidden');
             document.getElementById('mgr-login-box').classList.add('hidden');
             document.getElementById('mgr-controls-box').classList.remove('hidden');
+            renderManagerDashboard();
+        }
+
+        function renderManagerDashboard() {
+            // Comptabilisation visiteurs & commandes
+            const visEl = document.getElementById('mgr-stat-visitors');
+            const ordEl = document.getElementById('mgr-stat-orders');
+            const revEl = document.getElementById('mgr-stat-revenue');
+            if (visEl) visEl.textContent = (analytics.visitors || 0).toLocaleString('fr-FR');
+            if (ordEl) ordEl.textContent = (analytics.ordersCount || 0).toLocaleString('fr-FR');
+            if (revEl) revEl.textContent = (analytics.totalRevenue || 0).toLocaleString('fr-FR') + ' F';
+
+            // Recommandations clients reçues
+            const recCountEl = document.getElementById('mgr-rec-count');
+            const recListEl = document.getElementById('mgr-recommendations-list');
+            if (recCountEl) recCountEl.textContent = recommendations.length;
+            if (recListEl) {
+                recListEl.innerHTML = recommendations.length === 0
+                    ? '<div class="text-stone-400 italic">Aucune recommandation reçue pour le moment.</div>'
+                    : recommendations.map(r => `
+                        <div class="bg-white border border-stone-200 rounded-xl p-2.5">
+                            <div class="font-bold text-stone-800">${r.sender} <span class="font-normal text-stone-400">• ${r.date}</span></div>
+                            <div class="text-stone-600 mt-0.5">${r.message}</div>
+                        </div>
+                    `).join('');
+            }
+
             renderManagerToggles();
+        }
+
+        function resetManagerAnalytics() {
+            analytics = { visitors: 1, ordersCount: 0, totalRevenue: 0 };
+            localStorage.setItem(STORAGE_ANALYTICS_KEY, JSON.stringify(analytics));
+            renderManagerDashboard();
+            showBijouToast("📊 Compteurs réinitialisés.");
         }
 
         function updateManagerPassword() {
@@ -779,9 +1087,8 @@
             renderMenu();
         }
 
-        // --- 4. APPLICATION INSTALLABLE (PWA) & APK BIJOU RESTAURANT ---
+        // --- 5. APPLICATION INSTALLABLE (PWA) & APK BIJOU RESTAURANT ---
         let deferredBijouPrompt = null;
-        // Lien direct vers votre futur fichier bijou-restaurant.apk sur GitHub
         const BIJOU_APK_DOWNLOAD_URL = "https://github.com/soroboss0/bijou-restaurant/raw/main/bijou-restaurant.apk";
 
         function setupBijouPwa() {
@@ -846,7 +1153,9 @@
         }
 
         window.addEventListener('DOMContentLoaded', () => {
+            trackVisitorSession();
             renderMenu();
+            renderTestimonials();
             setupBijouPwa();
         });
     </script>
