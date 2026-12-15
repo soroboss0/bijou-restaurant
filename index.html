@@ -107,6 +107,24 @@
                         Le vrai goût fait maison, <span class="text-amber-400">chaud et livré chez vous !</span>
                     </h1>
 
+                    <!-- Alerte dynamique Menu du Jour (Agrandie & Clignotante) -->
+                    <div id="menu-day-alert-banner" class="hidden bg-gradient-to-r from-amber-600/35 via-red-600/30 to-amber-600/35 border-2 border-amber-400 text-white rounded-3xl px-5 py-4 shadow-2xl shadow-amber-500/30 animate-pulse flex items-center justify-between gap-4">
+                        <div class="flex items-center gap-3.5 text-left">
+                            <span class="w-4 h-4 rounded-full bg-red-500 animate-ping shrink-0"></span>
+                            <div>
+                                <div class="text-lg sm:text-2xl font-display font-extrabold uppercase tracking-wider text-amber-300 drop-shadow">
+                                    🚨 ALERTE MENU DU JOUR !
+                                </div>
+                                <div id="menu-day-alert-text" class="text-xs sm:text-sm font-bold text-white mt-0.5">
+                                    La carte vient d'être mise à jour par la cuisine BIJOU !
+                                </div>
+                            </div>
+                        </div>
+                        <button type="button" onclick="document.getElementById('menu-day-alert-banner').classList.add('hidden')" class="text-amber-200 hover:text-white p-1.5">
+                            <i class="fa-solid fa-xmark text-lg"></i>
+                        </button>
+                    </div>
+
                     <p class="text-stone-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
                         Bienvenue chez <strong>BIJOU</strong>. Savourez nos spécialités préparées chaque jour avec passion : Tchêp au poulet, Foutou, Fonio, Poisson braisé, Poulet Mayo, Poulet braisé et bon Placali.
                     </p>
@@ -169,8 +187,14 @@
     <!-- ==================== MENU DU JOUR ==================== -->
     <section id="menu-du-jour" class="py-16 lg:py-24">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-10">
-                <span class="text-amber-600 font-extrabold text-xs uppercase tracking-widest">Menu du Jour</span>
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <div class="inline-flex items-center gap-3 px-6 py-2.5 rounded-2xl bg-amber-500/15 border-2 border-amber-500 shadow-lg shadow-amber-500/20 animate-pulse mb-3">
+                    <span class="w-3.5 h-3.5 rounded-full bg-red-600 animate-ping"></span>
+                    <span class="text-amber-600 font-display font-extrabold text-xl sm:text-3xl uppercase tracking-widest">
+                        🚨 MENU DU JOUR
+                    </span>
+                    <span class="w-3.5 h-3.5 rounded-full bg-red-600 animate-ping"></span>
+                </div>
                 <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-stone-900 mt-2">Nos Plats & Grillades</h2>
                 <p class="text-stone-600 text-sm sm:text-base mt-2">Choisissez vos plats chauds préparés le jour même à Grand Gbapleu, Man.</p>
             </div>
@@ -385,7 +409,7 @@
             <div class="flex items-center justify-between border-b border-stone-100 pb-4">
                 <div>
                     <h3 class="font-display font-extrabold text-xl text-stone-900">🔐 Compte Gestionnaire — BIJOU</h3>
-                    <p class="text-xs text-stone-500">Gestion des plats disponibles du jour (Code par défaut : 2026)</p>
+                    <p class="text-xs text-stone-500">Accès réservé à la responsable de BIJOU</p>
                 </div>
                 <button type="button" onclick="closeManagerModal()" class="w-9 h-9 rounded-full bg-stone-100 text-stone-600 flex items-center justify-center">
                     <i class="fa-solid fa-xmark"></i>
@@ -393,20 +417,40 @@
             </div>
 
             <div id="mgr-login-box" class="space-y-3">
-                <label class="block text-xs font-bold text-stone-700">Code PIN Gestionnaire</label>
-                <input type="password" id="mgr-pin-input" placeholder="Entrez le code PIN (2026)" class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm font-mono">
-                <p id="mgr-pin-error" class="hidden text-xs text-rose-600 font-semibold">Code PIN incorrect. Veuillez réessayer.</p>
+                <label class="block text-xs font-bold text-stone-700">Mot de passe Gestionnaire</label>
+                <input type="password" id="mgr-pin-input" placeholder="Entrez votre mot de passe gestionnaire" class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm font-mono">
+                <p id="mgr-pin-error" class="hidden text-xs text-rose-600 font-semibold">Mot de passe incorrect. Veuillez réessayer.</p>
                 <button type="button" onclick="unlockManagerMenu()" class="w-full py-3 rounded-xl bg-bijou-dark text-white font-bold text-sm">
                     Déverrouiller le Menu du Jour
                 </button>
             </div>
 
             <div id="mgr-controls-box" class="hidden space-y-4">
-                <div id="mgr-dishes-toggles" class="space-y-2 max-h-64 overflow-y-auto">
+                <div class="flex items-center justify-between bg-amber-50 border border-amber-200 rounded-xl px-3.5 py-2.5 text-xs">
+                    <span id="mgr-available-counter" class="font-bold text-stone-800">9 / 9 plats disponibles</span>
+                    <button type="button" onclick="lockManagerSession(true)" class="text-rose-600 hover:underline font-bold">
+                        🔒 Verrouiller maintenant
+                    </button>
+                </div>
+
+                <div id="mgr-dishes-toggles" class="space-y-2 max-h-56 overflow-y-auto">
                     <!-- Interrupteurs plats -->
                 </div>
-                <button type="button" onclick="closeManagerModal()" class="w-full py-3 rounded-xl bg-emerald-600 text-white font-bold text-sm">
-                    ✅ Valider le Menu du Jour
+
+                <!-- Modification du mot de passe gestionnaire -->
+                <div class="bg-stone-50 border border-stone-200 rounded-2xl p-4 space-y-2.5">
+                    <label class="block text-xs font-bold text-stone-800">🔑 Modifier le mot de passe Gestionnaire</label>
+                    <div class="flex flex-col sm:flex-row gap-2">
+                        <input type="password" id="mgr-new-pin-input" placeholder="Nouveau mot de passe (min. 4 car.)" class="flex-1 border border-stone-300 rounded-xl px-3.5 py-2 text-xs font-mono">
+                        <button type="button" onclick="updateManagerPassword()" class="px-4 py-2 rounded-xl bg-stone-800 hover:bg-stone-700 text-white font-bold text-xs whitespace-nowrap">
+                            Enregistrer
+                        </button>
+                    </div>
+                    <p id="mgr-pin-change-msg" class="hidden text-[11px] font-semibold"></p>
+                </div>
+
+                <button type="button" onclick="validateAndLockMenuOfDay()" class="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shadow-lg transition-colors">
+                    ✅ Valider le Menu du Jour & Verrouiller
                 </button>
             </div>
         </div>
@@ -561,78 +605,102 @@
             modal.classList.remove('flex');
         }
 
-        function changeQty(idx, delta) {
+        function renderCart() {
+            const container = document.getElementById('cart-items-container');
+            const subtotalEl = document.getElementById('cart-subtotal');
+            const feeEl = document.getElementById('cart-delivery-fee');
+            const grandTotalEl = document.getElementById('cart-grand-total');
+            const zoneSelect = document.getElementById('delivery-zone');
+            const fee = parseInt(zoneSelect ? zoneSelect.value : '500', 10) || 0;
+
+            if (cart.length === 0) {
+                container.innerHTML = `<div class="text-center py-6 text-xs text-stone-400">Votre panier est vide. Ajoutez un plat depuis la carte !</div>`;
+            } else {
+                container.innerHTML = cart.map((item, index) => `
+                    <div class="flex items-center justify-between bg-stone-50 border border-stone-200 rounded-xl px-3.5 py-2.5 text-xs">
+                        <div>
+                            <div class="font-bold text-stone-900">${item.label}</div>
+                            <div class="text-stone-500">${item.price.toLocaleString('fr-FR')} FCFA × ${item.qty}</div>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="changeCartQty(${index}, -1)" class="w-7 h-7 rounded-lg bg-stone-200 font-bold text-stone-700">-</button>
+                            <span class="font-bold">${item.qty}</span>
+                            <button type="button" onclick="changeCartQty(${index}, 1)" class="w-7 h-7 rounded-lg bg-amber-600 font-bold text-white">+</button>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+            const grandTotal = subtotal + (cart.length > 0 ? fee : 0);
+
+            subtotalEl.textContent = subtotal.toLocaleString('fr-FR') + ' FCFA';
+            feeEl.textContent = (cart.length > 0 ? fee : 0).toLocaleString('fr-FR') + ' FCFA';
+            grandTotalEl.textContent = grandTotal.toLocaleString('fr-FR') + ' FCFA';
+        }
+
+        function changeCartQty(idx, delta) {
             cart[idx].qty += delta;
             if (cart[idx].qty <= 0) cart.splice(idx, 1);
             updateCartBadges();
             renderCart();
         }
 
-        function renderCart() {
-            const container = document.getElementById('cart-items-container');
-            const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
-            const fee = parseInt(document.getElementById('delivery-zone').value, 10) || 0;
-            const total = subtotal + fee;
-
-            if (cart.length === 0) {
-                container.innerHTML = `<div class="text-center py-6 text-xs text-stone-500">Votre panier est vide. Choisissez un plat sur la carte !</div>`;
-            } else {
-                container.innerHTML = cart.map((item, idx) => `
-                    <div class="flex items-center justify-between bg-stone-50 p-3 rounded-xl border border-stone-200/70 text-xs">
-                        <div>
-                            <div class="font-bold text-stone-900">${item.label}</div>
-                            <div class="text-stone-500">${(item.price * item.qty).toLocaleString('fr-FR')} FCFA</div>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <button type="button" onclick="changeQty(${idx}, -1)" class="w-7 h-7 rounded-lg bg-stone-200 font-bold">-</button>
-                            <span class="font-bold">${item.qty}</span>
-                            <button type="button" onclick="changeQty(${idx}, 1)" class="w-7 h-7 rounded-lg bg-amber-600 text-white font-bold">+</button>
-                        </div>
-                    </div>
-                `).join('');
-            }
-
-            document.getElementById('cart-subtotal').textContent = subtotal.toLocaleString('fr-FR') + ' FCFA';
-            document.getElementById('cart-delivery-fee').textContent = fee.toLocaleString('fr-FR') + ' FCFA';
-            document.getElementById('cart-grand-total').textContent = total.toLocaleString('fr-FR') + ' FCFA';
-        }
-
         function sendWhatsAppOrder() {
             if (cart.length === 0) {
-                showBijouToast("Ajoutez d'abord un plat à votre panier.");
+                showBijouToast("Ajoutez au moins un plat à votre panier !");
                 return;
             }
             const name = (document.getElementById('cust-name').value || '').trim();
             const address = (document.getElementById('cust-address').value || '').trim();
             if (!name || !address) {
-                showBijouToast("Veuillez renseigner votre nom et votre quartier à Man.");
+                showBijouToast("Veuillez renseigner votre nom et votre quartier !");
                 return;
             }
-
             const zoneSelect = document.getElementById('delivery-zone');
-            const zoneLabel = zoneSelect.options[zoneSelect.selectedIndex].textContent;
+            const zoneText = zoneSelect.options[zoneSelect.selectedIndex].textContent;
             const fee = parseInt(zoneSelect.value, 10) || 0;
             const payment = document.getElementById('payment-method').value;
             const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
             const total = subtotal + fee;
 
-            const itemsLines = cart.map(i => `• ${i.qty}x ${i.label} = ${(i.price * i.qty).toLocaleString('fr-FR')} FCFA`).join('%0A');
-            const message = `*NOUVELLE COMMANDE — BIJOU RESTAURANT*%0A%0A*Client :* ${encodeURIComponent(name)}%0A*Zone :* ${encodeURIComponent(zoneLabel)}%0A*Repère :* ${encodeURIComponent(address)}%0A*Paiement :* ${encodeURIComponent(payment)}%0A%0A*Détails :*%0A${itemsLines}%0A%0A*Total à payer :* ${total.toLocaleString('fr-FR')} FCFA`;
+            const lines = cart.map(i => `• ${i.qty}x ${i.label} (${(i.price * i.qty).toLocaleString('fr-FR')} F)`).join('\n');
+            const msg = `🍽️ *NOUVELLE COMMANDE — RESTAURANT BIJOU*\n\n👤 *Client :* ${name}\n📍 *Zone :* ${zoneText}\n🏠 *Repère :* ${address}\n💳 *Paiement :* ${payment}\n\n📋 *Détails :*\n${lines}\n\n🛵 *Livraison :* ${fee.toLocaleString('fr-FR')} FCFA\n💰 *TOTAL :* ${total.toLocaleString('fr-FR')} FCFA`;
 
-            window.open(`https://wa.me/2250714813043?text=${message}`, '_blank');
+            window.open(`https://wa.me/2250714813043?text=${encodeURIComponent(msg)}`, '_blank');
         }
 
-        // --- 3. GESTIONNAIRE MENU DU JOUR ---
+        // --- 3. GESTIONNAIRE MENU DU JOUR & SÉCURITÉ ---
         function openManagerModal() {
+            lockManagerSession(false);
             const modal = document.getElementById('manager-modal');
             modal.classList.remove('hidden');
             modal.classList.add('flex');
         }
 
         function closeManagerModal() {
+            lockManagerSession(false);
             const modal = document.getElementById('manager-modal');
             modal.classList.add('hidden');
             modal.classList.remove('flex');
+        }
+
+        function lockManagerSession(notify = false) {
+            const loginBox = document.getElementById('mgr-login-box');
+            const controlsBox = document.getElementById('mgr-controls-box');
+            const pinInput = document.getElementById('mgr-pin-input');
+            const pinError = document.getElementById('mgr-pin-error');
+            const changeMsg = document.getElementById('mgr-pin-change-msg');
+
+            if (loginBox) loginBox.classList.remove('hidden');
+            if (controlsBox) controlsBox.classList.add('hidden');
+            if (pinInput) pinInput.value = '';
+            if (pinError) pinError.classList.add('hidden');
+            if (changeMsg) changeMsg.classList.add('hidden');
+
+            if (notify) {
+                showBijouToast("🔒 Espace gestionnaire verrouillé.");
+            }
         }
 
         function unlockManagerMenu() {
@@ -648,8 +716,52 @@
             renderManagerToggles();
         }
 
+        function updateManagerPassword() {
+            const newPinInput = document.getElementById('mgr-new-pin-input');
+            const msgEl = document.getElementById('mgr-pin-change-msg');
+            const newPin = (newPinInput.value || '').trim();
+
+            msgEl.classList.remove('hidden');
+            if (newPin.length < 4) {
+                msgEl.className = 'text-[11px] font-semibold text-rose-600';
+                msgEl.textContent = '⚠️ Le mot de passe doit contenir au moins 4 caractères.';
+                return;
+            }
+
+            localStorage.setItem(STORAGE_PIN_KEY, newPin);
+            newPinInput.value = '';
+            msgEl.className = 'text-[11px] font-semibold text-emerald-600';
+            msgEl.textContent = '✅ Nouveau mot de passe enregistré avec succès !';
+            showBijouToast("🔑 Mot de passe gestionnaire modifié !");
+        }
+
+        function validateAndLockMenuOfDay() {
+            localStorage.setItem(STORAGE_DISHES_KEY, JSON.stringify(dishes));
+            renderMenu();
+
+            const availableList = dishes.filter(d => d.available).map(d => d.name);
+            const banner = document.getElementById('menu-day-alert-banner');
+            const bannerText = document.getElementById('menu-day-alert-text');
+
+            if (banner && bannerText) {
+                bannerText.textContent = availableList.length > 0
+                    ? `📢 MENU DU JOUR VALIDÉ (${availableList.length} plats disponibles) : ${availableList.join(', ')}.`
+                    : `📢 MENU DU JOUR : Tous les plats sont actuellement épuisés pour aujourd'hui.`;
+                banner.classList.remove('hidden');
+            }
+
+            closeManagerModal();
+            showBijouToast("📢 MENU DU JOUR validé et espace gestionnaire verrouillé !");
+        }
+
         function renderManagerToggles() {
             const container = document.getElementById('mgr-dishes-toggles');
+            const counterEl = document.getElementById('mgr-available-counter');
+            const availableCount = dishes.filter(d => d.available).length;
+            if (counterEl) {
+                counterEl.textContent = `${availableCount} / ${dishes.length} plats disponibles`;
+            }
+
             container.innerHTML = dishes.map((d, idx) => `
                 <div class="flex items-center justify-between p-3 rounded-xl bg-stone-50 border border-stone-200 text-xs">
                     <span class="font-bold text-stone-900">${d.name} (${d.price} F)</span>
